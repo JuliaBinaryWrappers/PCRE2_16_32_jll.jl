@@ -1,0 +1,1089 @@
+version = "10.50.0"
+format_version = "1.0"
+name = "PCRE2_16_32"
+julia_compat = "1.10"
+platform_augmentation_code = ""
+
+[[builds]]
+name = "PCRE2_16_32"
+platform = "x86_64-linux-gnu"
+deps = []
+lazy = "false"
+src_version = "10.50.0"
+
+    [builds.artifact]
+    treehash = "sha1:ab88f2a76b475664e8895123701043d97b99d4a2"
+
+        [[builds.artifact.download_sources]]
+        tarball_hash = "sha256:d73122e7fed905e99fcf48665a221a5991f5359e8253b191c32a595038deb7dc"
+        url = "https://github.com/JuliaBinaryWrappers/PCRE2_16_32_jll.jl/releases/download/PCRE2_16_32-v10.50.0/PCRE2_16_32.v10.50.0.x86_64-linux-gnu.tar.gz"
+
+    [[builds.licenses]]
+    filename = "LICENCE.md"
+    license_type = "BSD-3-Clause"
+    license_text = """PCRE2 Licence\n=============\n\n| SPDX-License-Identifier: | BSD-3-Clause WITH PCRE2-exception |\n|---------|-------|\n\nPCRE2 is a library of functions to support regular expressions whose syntax\nand semantics are as close as possible to those of the Perl 5 language.\n\nReleases 10.00 and above of PCRE2 are distributed under the terms of the \"BSD\"\nlicence, as specified below, with one exemption for certain binary\nredistributions. The documentation for PCRE2, supplied in the \"doc\" directory,\nis distributed under the same terms as the software itself. The data in the\ntestdata directory is not copyrighted and is in the public domain.\n\nThe basic library functions are written in C and are freestanding. Also\nincluded in the distribution is a just-in-time compiler that can be used to\noptimize pattern matching. This is an optional feature that can be omitted when\nthe library is built. The just-in-time compiler is separately licensed under the\n\"2-clause BSD\" licence.\n\n\nCOPYRIGHT\n---------\n\n### The basic library functions\n\n    Written by:       Philip Hazel\n    Email local part: Philip.Hazel\n    Email domain:     gmail.com\n\n    Retired from University of Cambridge Computing Service,\n    Cambridge, England.\n\n    Copyright (c) 1997-2007 University of Cambridge\n    Copyright (c) 2007-2024 Philip Hazel\n    All rights reserved.\n\n### PCRE2 Just-In-Time compilation support\n\n    Written by:       Zoltan Herczeg\n    Email local part: hzmester\n    Email domain:     freemail.hu\n\n    Copyright (c) 2010-2024 Zoltan Herczeg\n    All rights reserved.\n\n### Stack-less Just-In-Time compiler\n\n    Written by:       Zoltan Herczeg\n    Email local part: hzmester\n    Email domain:     freemail.hu\n\n    Copyright (c) 2009-2024 Zoltan Herczeg\n    All rights reserved.\n\nThe code in the `deps/sljit` directory has its own LICENSE file.\n\n### All other contributions\n\nMany other contributors have participated in the authorship of PCRE2. As PCRE2\nhas never required a Contributor Licensing Agreement, or other copyright\nassignment agreement, all contributions have copyright retained by each\noriginal contributor or their employer.\n\n\nTHE \"BSD\" LICENCE\n-----------------\n\nRedistribution and use in source and binary forms, with or without\nmodification, are permitted provided that the following conditions are met:\n\n* Redistributions of source code must retain the above copyright notices,\n  this list of conditions and the following disclaimer.\n\n* Redistributions in binary form must reproduce the above copyright\n  notices, this list of conditions and the following disclaimer in the\n  documentation and/or other materials provided with the distribution.\n\n* Neither the name of the University of Cambridge nor the names of any\n  contributors may be used to endorse or promote products derived from this\n  software without specific prior written permission.\n\nTHIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS \"AS IS\"\nAND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE\nIMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE\nARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE\nLIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR\nCONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF\nSUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS\nINTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN\nCONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE)\nARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE\nPOSSIBILITY OF SUCH DAMAGE.\n\n\nEXEMPTION FOR BINARY LIBRARY-LIKE PACKAGES\n------------------------------------------\n\nThe second condition in the BSD licence (covering binary redistributions) does\nnot apply all the way down a chain of software. If binary package A includes\nPCRE2, it must respect the condition, but if package B is software that\nincludes package A, the condition is not imposed on package B unless it uses\nPCRE2 independently.\n"""
+
+    [[builds.products]]
+    flags = ["RTLD_DEEPBIND", "RTLD_LAZY"]
+    path = "lib/libpcre2-16.so.0.17.0"
+    linkage = "dynamic"
+    type = "library"
+    name = "libpcre2_16"
+    soname = "libpcre2-16.so.0"
+    system_deps = ["c", "pthread"]
+    deps = []
+    [[builds.products]]
+    flags = ["RTLD_DEEPBIND", "RTLD_LAZY"]
+    path = "lib/libpcre2-32.so.0.17.0"
+    linkage = "dynamic"
+    type = "library"
+    name = "libpcre2_32"
+    soname = "libpcre2-32.so.0"
+    system_deps = ["c", "pthread"]
+    deps = []
+
+    [builds.auxilliary_artifacts.extract_log]
+    treehash = "sha1:0e2f610b3a7fb7feed0fec3ccfb6669b6273d246"
+
+        [[builds.auxilliary_artifacts.extract_log.download_sources]]
+        tarball_hash = "sha256:8b2574297329b42e4b385c1dc32075a8527df6574e8516bf4a49869d86b2c4ce"
+        url = "https://github.com/JuliaBinaryWrappers/PCRE2_16_32_jll.jl/releases/download/PCRE2_16_32-v10.50.0/PCRE2_16_32-extract_log.v10.50.0.x86_64-linux-gnu.tar.gz"
+
+    [builds.auxilliary_artifacts.build_log]
+    treehash = "sha1:fd026d5dd81f32d93ec07469f03b0c1e1b2977d1"
+
+        [[builds.auxilliary_artifacts.build_log.download_sources]]
+        tarball_hash = "sha256:4d07faaac8eb412451f455fe5e4cc6682cd11c5846f1306ebef34e220c73ad9e"
+        url = "https://github.com/JuliaBinaryWrappers/PCRE2_16_32_jll.jl/releases/download/PCRE2_16_32-v10.50.0/PCRE2_16_32-build_log.v10.50.0.x86_64-linux-gnu.tar.gz"
+
+    [[builds.sources]]
+    treehash = "sha1:5fd0201b36a6a0b7c092b64fb9993e1eb87c91f2"
+    url = "https://github.com/PCRE2Project/pcre2/releases/download/pcre2-10.50/pcre2-10.50.tar.bz2"
+
+    [builds.callback_defs]
+[[builds]]
+name = "PCRE2_16_32"
+platform = "i686-linux-gnu"
+deps = []
+lazy = "false"
+src_version = "10.50.0"
+
+    [builds.artifact]
+    treehash = "sha1:651d4c7ae06d5b471355f8e1d580e1163d5e2725"
+
+        [[builds.artifact.download_sources]]
+        tarball_hash = "sha256:e89b7a216c14ddb28de7819ef3486e03717f6c4a38de62f8a796459ff6fc5dec"
+        url = "https://github.com/JuliaBinaryWrappers/PCRE2_16_32_jll.jl/releases/download/PCRE2_16_32-v10.50.0/PCRE2_16_32.v10.50.0.i686-linux-gnu.tar.gz"
+
+    [[builds.licenses]]
+    filename = "LICENCE.md"
+    license_type = "BSD-3-Clause"
+    license_text = """PCRE2 Licence\n=============\n\n| SPDX-License-Identifier: | BSD-3-Clause WITH PCRE2-exception |\n|---------|-------|\n\nPCRE2 is a library of functions to support regular expressions whose syntax\nand semantics are as close as possible to those of the Perl 5 language.\n\nReleases 10.00 and above of PCRE2 are distributed under the terms of the \"BSD\"\nlicence, as specified below, with one exemption for certain binary\nredistributions. The documentation for PCRE2, supplied in the \"doc\" directory,\nis distributed under the same terms as the software itself. The data in the\ntestdata directory is not copyrighted and is in the public domain.\n\nThe basic library functions are written in C and are freestanding. Also\nincluded in the distribution is a just-in-time compiler that can be used to\noptimize pattern matching. This is an optional feature that can be omitted when\nthe library is built. The just-in-time compiler is separately licensed under the\n\"2-clause BSD\" licence.\n\n\nCOPYRIGHT\n---------\n\n### The basic library functions\n\n    Written by:       Philip Hazel\n    Email local part: Philip.Hazel\n    Email domain:     gmail.com\n\n    Retired from University of Cambridge Computing Service,\n    Cambridge, England.\n\n    Copyright (c) 1997-2007 University of Cambridge\n    Copyright (c) 2007-2024 Philip Hazel\n    All rights reserved.\n\n### PCRE2 Just-In-Time compilation support\n\n    Written by:       Zoltan Herczeg\n    Email local part: hzmester\n    Email domain:     freemail.hu\n\n    Copyright (c) 2010-2024 Zoltan Herczeg\n    All rights reserved.\n\n### Stack-less Just-In-Time compiler\n\n    Written by:       Zoltan Herczeg\n    Email local part: hzmester\n    Email domain:     freemail.hu\n\n    Copyright (c) 2009-2024 Zoltan Herczeg\n    All rights reserved.\n\nThe code in the `deps/sljit` directory has its own LICENSE file.\n\n### All other contributions\n\nMany other contributors have participated in the authorship of PCRE2. As PCRE2\nhas never required a Contributor Licensing Agreement, or other copyright\nassignment agreement, all contributions have copyright retained by each\noriginal contributor or their employer.\n\n\nTHE \"BSD\" LICENCE\n-----------------\n\nRedistribution and use in source and binary forms, with or without\nmodification, are permitted provided that the following conditions are met:\n\n* Redistributions of source code must retain the above copyright notices,\n  this list of conditions and the following disclaimer.\n\n* Redistributions in binary form must reproduce the above copyright\n  notices, this list of conditions and the following disclaimer in the\n  documentation and/or other materials provided with the distribution.\n\n* Neither the name of the University of Cambridge nor the names of any\n  contributors may be used to endorse or promote products derived from this\n  software without specific prior written permission.\n\nTHIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS \"AS IS\"\nAND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE\nIMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE\nARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE\nLIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR\nCONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF\nSUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS\nINTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN\nCONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE)\nARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE\nPOSSIBILITY OF SUCH DAMAGE.\n\n\nEXEMPTION FOR BINARY LIBRARY-LIKE PACKAGES\n------------------------------------------\n\nThe second condition in the BSD licence (covering binary redistributions) does\nnot apply all the way down a chain of software. If binary package A includes\nPCRE2, it must respect the condition, but if package B is software that\nincludes package A, the condition is not imposed on package B unless it uses\nPCRE2 independently.\n"""
+
+    [[builds.products]]
+    flags = ["RTLD_DEEPBIND", "RTLD_LAZY"]
+    path = "lib/libpcre2-16.so.0.17.0"
+    linkage = "dynamic"
+    type = "library"
+    name = "libpcre2_16"
+    soname = "libpcre2-16.so.0"
+    system_deps = ["c", "pthread"]
+    deps = []
+    [[builds.products]]
+    flags = ["RTLD_DEEPBIND", "RTLD_LAZY"]
+    path = "lib/libpcre2-32.so.0.17.0"
+    linkage = "dynamic"
+    type = "library"
+    name = "libpcre2_32"
+    soname = "libpcre2-32.so.0"
+    system_deps = ["c", "pthread"]
+    deps = []
+
+    [builds.auxilliary_artifacts.extract_log]
+    treehash = "sha1:5f6d4ad89f7987ca913607cb9a0f04814ac2755a"
+
+        [[builds.auxilliary_artifacts.extract_log.download_sources]]
+        tarball_hash = "sha256:9cc33184d33482c31c925124e37f53b84bdedf68c2885d21d3f930fef5b348c0"
+        url = "https://github.com/JuliaBinaryWrappers/PCRE2_16_32_jll.jl/releases/download/PCRE2_16_32-v10.50.0/PCRE2_16_32-extract_log.v10.50.0.i686-linux-gnu.tar.gz"
+
+    [builds.auxilliary_artifacts.build_log]
+    treehash = "sha1:7e61aca0bd58ebd946b04b4d4ff6478d2344365e"
+
+        [[builds.auxilliary_artifacts.build_log.download_sources]]
+        tarball_hash = "sha256:f01752ba87969a5121018f45880f3eb583cf5ce6f991b28bf7135b55b3dbb1e1"
+        url = "https://github.com/JuliaBinaryWrappers/PCRE2_16_32_jll.jl/releases/download/PCRE2_16_32-v10.50.0/PCRE2_16_32-build_log.v10.50.0.i686-linux-gnu.tar.gz"
+
+    [[builds.sources]]
+    treehash = "sha1:5fd0201b36a6a0b7c092b64fb9993e1eb87c91f2"
+    url = "https://github.com/PCRE2Project/pcre2/releases/download/pcre2-10.50/pcre2-10.50.tar.bz2"
+
+    [builds.callback_defs]
+[[builds]]
+name = "PCRE2_16_32"
+platform = "aarch64-linux-gnu"
+deps = []
+lazy = "false"
+src_version = "10.50.0"
+
+    [builds.artifact]
+    treehash = "sha1:2964e61fa3a3665c56330ad4b625f150e06c48af"
+
+        [[builds.artifact.download_sources]]
+        tarball_hash = "sha256:11a4e54109f0c680802fa554e5182df30d9c913e02d778b5e193d4c50d750a1c"
+        url = "https://github.com/JuliaBinaryWrappers/PCRE2_16_32_jll.jl/releases/download/PCRE2_16_32-v10.50.0/PCRE2_16_32.v10.50.0.aarch64-linux-gnu.tar.gz"
+
+    [[builds.licenses]]
+    filename = "LICENCE.md"
+    license_type = "BSD-3-Clause"
+    license_text = """PCRE2 Licence\n=============\n\n| SPDX-License-Identifier: | BSD-3-Clause WITH PCRE2-exception |\n|---------|-------|\n\nPCRE2 is a library of functions to support regular expressions whose syntax\nand semantics are as close as possible to those of the Perl 5 language.\n\nReleases 10.00 and above of PCRE2 are distributed under the terms of the \"BSD\"\nlicence, as specified below, with one exemption for certain binary\nredistributions. The documentation for PCRE2, supplied in the \"doc\" directory,\nis distributed under the same terms as the software itself. The data in the\ntestdata directory is not copyrighted and is in the public domain.\n\nThe basic library functions are written in C and are freestanding. Also\nincluded in the distribution is a just-in-time compiler that can be used to\noptimize pattern matching. This is an optional feature that can be omitted when\nthe library is built. The just-in-time compiler is separately licensed under the\n\"2-clause BSD\" licence.\n\n\nCOPYRIGHT\n---------\n\n### The basic library functions\n\n    Written by:       Philip Hazel\n    Email local part: Philip.Hazel\n    Email domain:     gmail.com\n\n    Retired from University of Cambridge Computing Service,\n    Cambridge, England.\n\n    Copyright (c) 1997-2007 University of Cambridge\n    Copyright (c) 2007-2024 Philip Hazel\n    All rights reserved.\n\n### PCRE2 Just-In-Time compilation support\n\n    Written by:       Zoltan Herczeg\n    Email local part: hzmester\n    Email domain:     freemail.hu\n\n    Copyright (c) 2010-2024 Zoltan Herczeg\n    All rights reserved.\n\n### Stack-less Just-In-Time compiler\n\n    Written by:       Zoltan Herczeg\n    Email local part: hzmester\n    Email domain:     freemail.hu\n\n    Copyright (c) 2009-2024 Zoltan Herczeg\n    All rights reserved.\n\nThe code in the `deps/sljit` directory has its own LICENSE file.\n\n### All other contributions\n\nMany other contributors have participated in the authorship of PCRE2. As PCRE2\nhas never required a Contributor Licensing Agreement, or other copyright\nassignment agreement, all contributions have copyright retained by each\noriginal contributor or their employer.\n\n\nTHE \"BSD\" LICENCE\n-----------------\n\nRedistribution and use in source and binary forms, with or without\nmodification, are permitted provided that the following conditions are met:\n\n* Redistributions of source code must retain the above copyright notices,\n  this list of conditions and the following disclaimer.\n\n* Redistributions in binary form must reproduce the above copyright\n  notices, this list of conditions and the following disclaimer in the\n  documentation and/or other materials provided with the distribution.\n\n* Neither the name of the University of Cambridge nor the names of any\n  contributors may be used to endorse or promote products derived from this\n  software without specific prior written permission.\n\nTHIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS \"AS IS\"\nAND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE\nIMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE\nARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE\nLIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR\nCONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF\nSUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS\nINTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN\nCONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE)\nARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE\nPOSSIBILITY OF SUCH DAMAGE.\n\n\nEXEMPTION FOR BINARY LIBRARY-LIKE PACKAGES\n------------------------------------------\n\nThe second condition in the BSD licence (covering binary redistributions) does\nnot apply all the way down a chain of software. If binary package A includes\nPCRE2, it must respect the condition, but if package B is software that\nincludes package A, the condition is not imposed on package B unless it uses\nPCRE2 independently.\n"""
+
+    [[builds.products]]
+    flags = ["RTLD_DEEPBIND", "RTLD_LAZY"]
+    path = "lib/libpcre2-16.so.0.17.0"
+    linkage = "dynamic"
+    type = "library"
+    name = "libpcre2_16"
+    soname = "libpcre2-16.so.0"
+    system_deps = ["c", "pthread"]
+    deps = []
+    [[builds.products]]
+    flags = ["RTLD_DEEPBIND", "RTLD_LAZY"]
+    path = "lib/libpcre2-32.so.0.17.0"
+    linkage = "dynamic"
+    type = "library"
+    name = "libpcre2_32"
+    soname = "libpcre2-32.so.0"
+    system_deps = ["c", "pthread"]
+    deps = []
+
+    [builds.auxilliary_artifacts.extract_log]
+    treehash = "sha1:d1cd80062b0ba32086b78b066df6d5c098420d1b"
+
+        [[builds.auxilliary_artifacts.extract_log.download_sources]]
+        tarball_hash = "sha256:9fe997a30a540039e0f7a9c68b38c6787d699422dad32736bcfe8b22f30baa6d"
+        url = "https://github.com/JuliaBinaryWrappers/PCRE2_16_32_jll.jl/releases/download/PCRE2_16_32-v10.50.0/PCRE2_16_32-extract_log.v10.50.0.aarch64-linux-gnu.tar.gz"
+
+    [builds.auxilliary_artifacts.build_log]
+    treehash = "sha1:d3dc1149282359ea2190ad420d66b38f02b887e9"
+
+        [[builds.auxilliary_artifacts.build_log.download_sources]]
+        tarball_hash = "sha256:b9eb499416b16eb6a0952bd504110914ca0f1f36354dc54641dc31580cab76b9"
+        url = "https://github.com/JuliaBinaryWrappers/PCRE2_16_32_jll.jl/releases/download/PCRE2_16_32-v10.50.0/PCRE2_16_32-build_log.v10.50.0.aarch64-linux-gnu.tar.gz"
+
+    [[builds.sources]]
+    treehash = "sha1:5fd0201b36a6a0b7c092b64fb9993e1eb87c91f2"
+    url = "https://github.com/PCRE2Project/pcre2/releases/download/pcre2-10.50/pcre2-10.50.tar.bz2"
+
+    [builds.callback_defs]
+[[builds]]
+name = "PCRE2_16_32"
+platform = "armv6l-linux-gnueabihf"
+deps = []
+lazy = "false"
+src_version = "10.50.0"
+
+    [builds.artifact]
+    treehash = "sha1:0f6a58e6e62d57e15dd9ec2d595b902df54abbce"
+
+        [[builds.artifact.download_sources]]
+        tarball_hash = "sha256:26999a034f7107a23b1048c610c669edb7c7350fcfebbf63dd7f474beb3d2413"
+        url = "https://github.com/JuliaBinaryWrappers/PCRE2_16_32_jll.jl/releases/download/PCRE2_16_32-v10.50.0/PCRE2_16_32.v10.50.0.armv6l-linux-gnueabihf.tar.gz"
+
+    [[builds.licenses]]
+    filename = "LICENCE.md"
+    license_type = "BSD-3-Clause"
+    license_text = """PCRE2 Licence\n=============\n\n| SPDX-License-Identifier: | BSD-3-Clause WITH PCRE2-exception |\n|---------|-------|\n\nPCRE2 is a library of functions to support regular expressions whose syntax\nand semantics are as close as possible to those of the Perl 5 language.\n\nReleases 10.00 and above of PCRE2 are distributed under the terms of the \"BSD\"\nlicence, as specified below, with one exemption for certain binary\nredistributions. The documentation for PCRE2, supplied in the \"doc\" directory,\nis distributed under the same terms as the software itself. The data in the\ntestdata directory is not copyrighted and is in the public domain.\n\nThe basic library functions are written in C and are freestanding. Also\nincluded in the distribution is a just-in-time compiler that can be used to\noptimize pattern matching. This is an optional feature that can be omitted when\nthe library is built. The just-in-time compiler is separately licensed under the\n\"2-clause BSD\" licence.\n\n\nCOPYRIGHT\n---------\n\n### The basic library functions\n\n    Written by:       Philip Hazel\n    Email local part: Philip.Hazel\n    Email domain:     gmail.com\n\n    Retired from University of Cambridge Computing Service,\n    Cambridge, England.\n\n    Copyright (c) 1997-2007 University of Cambridge\n    Copyright (c) 2007-2024 Philip Hazel\n    All rights reserved.\n\n### PCRE2 Just-In-Time compilation support\n\n    Written by:       Zoltan Herczeg\n    Email local part: hzmester\n    Email domain:     freemail.hu\n\n    Copyright (c) 2010-2024 Zoltan Herczeg\n    All rights reserved.\n\n### Stack-less Just-In-Time compiler\n\n    Written by:       Zoltan Herczeg\n    Email local part: hzmester\n    Email domain:     freemail.hu\n\n    Copyright (c) 2009-2024 Zoltan Herczeg\n    All rights reserved.\n\nThe code in the `deps/sljit` directory has its own LICENSE file.\n\n### All other contributions\n\nMany other contributors have participated in the authorship of PCRE2. As PCRE2\nhas never required a Contributor Licensing Agreement, or other copyright\nassignment agreement, all contributions have copyright retained by each\noriginal contributor or their employer.\n\n\nTHE \"BSD\" LICENCE\n-----------------\n\nRedistribution and use in source and binary forms, with or without\nmodification, are permitted provided that the following conditions are met:\n\n* Redistributions of source code must retain the above copyright notices,\n  this list of conditions and the following disclaimer.\n\n* Redistributions in binary form must reproduce the above copyright\n  notices, this list of conditions and the following disclaimer in the\n  documentation and/or other materials provided with the distribution.\n\n* Neither the name of the University of Cambridge nor the names of any\n  contributors may be used to endorse or promote products derived from this\n  software without specific prior written permission.\n\nTHIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS \"AS IS\"\nAND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE\nIMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE\nARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE\nLIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR\nCONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF\nSUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS\nINTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN\nCONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE)\nARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE\nPOSSIBILITY OF SUCH DAMAGE.\n\n\nEXEMPTION FOR BINARY LIBRARY-LIKE PACKAGES\n------------------------------------------\n\nThe second condition in the BSD licence (covering binary redistributions) does\nnot apply all the way down a chain of software. If binary package A includes\nPCRE2, it must respect the condition, but if package B is software that\nincludes package A, the condition is not imposed on package B unless it uses\nPCRE2 independently.\n"""
+
+    [[builds.products]]
+    flags = ["RTLD_DEEPBIND", "RTLD_LAZY"]
+    path = "lib/libpcre2-16.so.0.17.0"
+    linkage = "dynamic"
+    type = "library"
+    name = "libpcre2_16"
+    soname = "libpcre2-16.so.0"
+    system_deps = ["c", "pthread"]
+    deps = []
+    [[builds.products]]
+    flags = ["RTLD_DEEPBIND", "RTLD_LAZY"]
+    path = "lib/libpcre2-32.so.0.17.0"
+    linkage = "dynamic"
+    type = "library"
+    name = "libpcre2_32"
+    soname = "libpcre2-32.so.0"
+    system_deps = ["c", "pthread"]
+    deps = []
+
+    [builds.auxilliary_artifacts.extract_log]
+    treehash = "sha1:70508371a13dce265050562dd85fd64ec89e6c97"
+
+        [[builds.auxilliary_artifacts.extract_log.download_sources]]
+        tarball_hash = "sha256:9f7348d53c0d9669a409d509ba780077ca1844cc05577ae8f42bf928c544fb22"
+        url = "https://github.com/JuliaBinaryWrappers/PCRE2_16_32_jll.jl/releases/download/PCRE2_16_32-v10.50.0/PCRE2_16_32-extract_log.v10.50.0.armv6l-linux-gnueabihf.tar.gz"
+
+    [builds.auxilliary_artifacts.build_log]
+    treehash = "sha1:769439619b8ce6f92c0a358b77d5536a8e7077fe"
+
+        [[builds.auxilliary_artifacts.build_log.download_sources]]
+        tarball_hash = "sha256:8a53d478112fa098bf693b550b7b1b430a82c7d0cbc569373bffdc3669a21db9"
+        url = "https://github.com/JuliaBinaryWrappers/PCRE2_16_32_jll.jl/releases/download/PCRE2_16_32-v10.50.0/PCRE2_16_32-build_log.v10.50.0.armv6l-linux-gnueabihf.tar.gz"
+
+    [[builds.sources]]
+    treehash = "sha1:5fd0201b36a6a0b7c092b64fb9993e1eb87c91f2"
+    url = "https://github.com/PCRE2Project/pcre2/releases/download/pcre2-10.50/pcre2-10.50.tar.bz2"
+
+    [builds.callback_defs]
+[[builds]]
+name = "PCRE2_16_32"
+platform = "armv7l-linux-gnueabihf"
+deps = []
+lazy = "false"
+src_version = "10.50.0"
+
+    [builds.artifact]
+    treehash = "sha1:502a32e7d16117c3078cd6139da1779a7669a3de"
+
+        [[builds.artifact.download_sources]]
+        tarball_hash = "sha256:74925be93152869fd8c9cf4853af3f71195ac55f491f4eab484f0366e3ba696f"
+        url = "https://github.com/JuliaBinaryWrappers/PCRE2_16_32_jll.jl/releases/download/PCRE2_16_32-v10.50.0/PCRE2_16_32.v10.50.0.armv7l-linux-gnueabihf.tar.gz"
+
+    [[builds.licenses]]
+    filename = "LICENCE.md"
+    license_type = "BSD-3-Clause"
+    license_text = """PCRE2 Licence\n=============\n\n| SPDX-License-Identifier: | BSD-3-Clause WITH PCRE2-exception |\n|---------|-------|\n\nPCRE2 is a library of functions to support regular expressions whose syntax\nand semantics are as close as possible to those of the Perl 5 language.\n\nReleases 10.00 and above of PCRE2 are distributed under the terms of the \"BSD\"\nlicence, as specified below, with one exemption for certain binary\nredistributions. The documentation for PCRE2, supplied in the \"doc\" directory,\nis distributed under the same terms as the software itself. The data in the\ntestdata directory is not copyrighted and is in the public domain.\n\nThe basic library functions are written in C and are freestanding. Also\nincluded in the distribution is a just-in-time compiler that can be used to\noptimize pattern matching. This is an optional feature that can be omitted when\nthe library is built. The just-in-time compiler is separately licensed under the\n\"2-clause BSD\" licence.\n\n\nCOPYRIGHT\n---------\n\n### The basic library functions\n\n    Written by:       Philip Hazel\n    Email local part: Philip.Hazel\n    Email domain:     gmail.com\n\n    Retired from University of Cambridge Computing Service,\n    Cambridge, England.\n\n    Copyright (c) 1997-2007 University of Cambridge\n    Copyright (c) 2007-2024 Philip Hazel\n    All rights reserved.\n\n### PCRE2 Just-In-Time compilation support\n\n    Written by:       Zoltan Herczeg\n    Email local part: hzmester\n    Email domain:     freemail.hu\n\n    Copyright (c) 2010-2024 Zoltan Herczeg\n    All rights reserved.\n\n### Stack-less Just-In-Time compiler\n\n    Written by:       Zoltan Herczeg\n    Email local part: hzmester\n    Email domain:     freemail.hu\n\n    Copyright (c) 2009-2024 Zoltan Herczeg\n    All rights reserved.\n\nThe code in the `deps/sljit` directory has its own LICENSE file.\n\n### All other contributions\n\nMany other contributors have participated in the authorship of PCRE2. As PCRE2\nhas never required a Contributor Licensing Agreement, or other copyright\nassignment agreement, all contributions have copyright retained by each\noriginal contributor or their employer.\n\n\nTHE \"BSD\" LICENCE\n-----------------\n\nRedistribution and use in source and binary forms, with or without\nmodification, are permitted provided that the following conditions are met:\n\n* Redistributions of source code must retain the above copyright notices,\n  this list of conditions and the following disclaimer.\n\n* Redistributions in binary form must reproduce the above copyright\n  notices, this list of conditions and the following disclaimer in the\n  documentation and/or other materials provided with the distribution.\n\n* Neither the name of the University of Cambridge nor the names of any\n  contributors may be used to endorse or promote products derived from this\n  software without specific prior written permission.\n\nTHIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS \"AS IS\"\nAND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE\nIMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE\nARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE\nLIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR\nCONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF\nSUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS\nINTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN\nCONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE)\nARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE\nPOSSIBILITY OF SUCH DAMAGE.\n\n\nEXEMPTION FOR BINARY LIBRARY-LIKE PACKAGES\n------------------------------------------\n\nThe second condition in the BSD licence (covering binary redistributions) does\nnot apply all the way down a chain of software. If binary package A includes\nPCRE2, it must respect the condition, but if package B is software that\nincludes package A, the condition is not imposed on package B unless it uses\nPCRE2 independently.\n"""
+
+    [[builds.products]]
+    flags = ["RTLD_DEEPBIND", "RTLD_LAZY"]
+    path = "lib/libpcre2-16.so.0.17.0"
+    linkage = "dynamic"
+    type = "library"
+    name = "libpcre2_16"
+    soname = "libpcre2-16.so.0"
+    system_deps = ["c", "pthread"]
+    deps = []
+    [[builds.products]]
+    flags = ["RTLD_DEEPBIND", "RTLD_LAZY"]
+    path = "lib/libpcre2-32.so.0.17.0"
+    linkage = "dynamic"
+    type = "library"
+    name = "libpcre2_32"
+    soname = "libpcre2-32.so.0"
+    system_deps = ["c", "pthread"]
+    deps = []
+
+    [builds.auxilliary_artifacts.extract_log]
+    treehash = "sha1:e39f0f5be268201c6bbd6dcc0c028681ab5c64f7"
+
+        [[builds.auxilliary_artifacts.extract_log.download_sources]]
+        tarball_hash = "sha256:bdf1fc30111016bc7a35d58830a91cdca21392bb80fe7ba98e064c2d69c8dd5e"
+        url = "https://github.com/JuliaBinaryWrappers/PCRE2_16_32_jll.jl/releases/download/PCRE2_16_32-v10.50.0/PCRE2_16_32-extract_log.v10.50.0.armv7l-linux-gnueabihf.tar.gz"
+
+    [builds.auxilliary_artifacts.build_log]
+    treehash = "sha1:7ae11fabbc1f1816b2173df989da3fe8e7a17a7b"
+
+        [[builds.auxilliary_artifacts.build_log.download_sources]]
+        tarball_hash = "sha256:5764080c7ef796b30eddd551129622d7c7d780dc581aac074d3930bd3703901d"
+        url = "https://github.com/JuliaBinaryWrappers/PCRE2_16_32_jll.jl/releases/download/PCRE2_16_32-v10.50.0/PCRE2_16_32-build_log.v10.50.0.armv7l-linux-gnueabihf.tar.gz"
+
+    [[builds.sources]]
+    treehash = "sha1:5fd0201b36a6a0b7c092b64fb9993e1eb87c91f2"
+    url = "https://github.com/PCRE2Project/pcre2/releases/download/pcre2-10.50/pcre2-10.50.tar.bz2"
+
+    [builds.callback_defs]
+[[builds]]
+name = "PCRE2_16_32"
+platform = "powerpc64le-linux-gnu"
+deps = []
+lazy = "false"
+src_version = "10.50.0"
+
+    [builds.artifact]
+    treehash = "sha1:1cfe011bd71e0675dc930d155ca3edbcfebd9bd8"
+
+        [[builds.artifact.download_sources]]
+        tarball_hash = "sha256:6733571727233a4bdc8341155a2e82f2d65f474ae5bacf7d27fbff27faab34c8"
+        url = "https://github.com/JuliaBinaryWrappers/PCRE2_16_32_jll.jl/releases/download/PCRE2_16_32-v10.50.0/PCRE2_16_32.v10.50.0.powerpc64le-linux-gnu.tar.gz"
+
+    [[builds.licenses]]
+    filename = "LICENCE.md"
+    license_type = "BSD-3-Clause"
+    license_text = """PCRE2 Licence\n=============\n\n| SPDX-License-Identifier: | BSD-3-Clause WITH PCRE2-exception |\n|---------|-------|\n\nPCRE2 is a library of functions to support regular expressions whose syntax\nand semantics are as close as possible to those of the Perl 5 language.\n\nReleases 10.00 and above of PCRE2 are distributed under the terms of the \"BSD\"\nlicence, as specified below, with one exemption for certain binary\nredistributions. The documentation for PCRE2, supplied in the \"doc\" directory,\nis distributed under the same terms as the software itself. The data in the\ntestdata directory is not copyrighted and is in the public domain.\n\nThe basic library functions are written in C and are freestanding. Also\nincluded in the distribution is a just-in-time compiler that can be used to\noptimize pattern matching. This is an optional feature that can be omitted when\nthe library is built. The just-in-time compiler is separately licensed under the\n\"2-clause BSD\" licence.\n\n\nCOPYRIGHT\n---------\n\n### The basic library functions\n\n    Written by:       Philip Hazel\n    Email local part: Philip.Hazel\n    Email domain:     gmail.com\n\n    Retired from University of Cambridge Computing Service,\n    Cambridge, England.\n\n    Copyright (c) 1997-2007 University of Cambridge\n    Copyright (c) 2007-2024 Philip Hazel\n    All rights reserved.\n\n### PCRE2 Just-In-Time compilation support\n\n    Written by:       Zoltan Herczeg\n    Email local part: hzmester\n    Email domain:     freemail.hu\n\n    Copyright (c) 2010-2024 Zoltan Herczeg\n    All rights reserved.\n\n### Stack-less Just-In-Time compiler\n\n    Written by:       Zoltan Herczeg\n    Email local part: hzmester\n    Email domain:     freemail.hu\n\n    Copyright (c) 2009-2024 Zoltan Herczeg\n    All rights reserved.\n\nThe code in the `deps/sljit` directory has its own LICENSE file.\n\n### All other contributions\n\nMany other contributors have participated in the authorship of PCRE2. As PCRE2\nhas never required a Contributor Licensing Agreement, or other copyright\nassignment agreement, all contributions have copyright retained by each\noriginal contributor or their employer.\n\n\nTHE \"BSD\" LICENCE\n-----------------\n\nRedistribution and use in source and binary forms, with or without\nmodification, are permitted provided that the following conditions are met:\n\n* Redistributions of source code must retain the above copyright notices,\n  this list of conditions and the following disclaimer.\n\n* Redistributions in binary form must reproduce the above copyright\n  notices, this list of conditions and the following disclaimer in the\n  documentation and/or other materials provided with the distribution.\n\n* Neither the name of the University of Cambridge nor the names of any\n  contributors may be used to endorse or promote products derived from this\n  software without specific prior written permission.\n\nTHIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS \"AS IS\"\nAND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE\nIMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE\nARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE\nLIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR\nCONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF\nSUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS\nINTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN\nCONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE)\nARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE\nPOSSIBILITY OF SUCH DAMAGE.\n\n\nEXEMPTION FOR BINARY LIBRARY-LIKE PACKAGES\n------------------------------------------\n\nThe second condition in the BSD licence (covering binary redistributions) does\nnot apply all the way down a chain of software. If binary package A includes\nPCRE2, it must respect the condition, but if package B is software that\nincludes package A, the condition is not imposed on package B unless it uses\nPCRE2 independently.\n"""
+
+    [[builds.products]]
+    flags = ["RTLD_DEEPBIND", "RTLD_LAZY"]
+    path = "lib/libpcre2-16.so.0.17.0"
+    linkage = "dynamic"
+    type = "library"
+    name = "libpcre2_16"
+    soname = "libpcre2-16.so.0"
+    system_deps = ["c", "pthread"]
+    deps = []
+    [[builds.products]]
+    flags = ["RTLD_DEEPBIND", "RTLD_LAZY"]
+    path = "lib/libpcre2-32.so.0.17.0"
+    linkage = "dynamic"
+    type = "library"
+    name = "libpcre2_32"
+    soname = "libpcre2-32.so.0"
+    system_deps = ["c", "pthread"]
+    deps = []
+
+    [builds.auxilliary_artifacts.extract_log]
+    treehash = "sha1:e50a8d60a547382e1fe9820efb284c16a43be1f2"
+
+        [[builds.auxilliary_artifacts.extract_log.download_sources]]
+        tarball_hash = "sha256:02ac6cdd8875f8ffd498830df11dd6b5c3fede8de67717569331fa81569f4682"
+        url = "https://github.com/JuliaBinaryWrappers/PCRE2_16_32_jll.jl/releases/download/PCRE2_16_32-v10.50.0/PCRE2_16_32-extract_log.v10.50.0.powerpc64le-linux-gnu.tar.gz"
+
+    [builds.auxilliary_artifacts.build_log]
+    treehash = "sha1:27341bbb261ce9b488d6e61c58f22db056e39ae4"
+
+        [[builds.auxilliary_artifacts.build_log.download_sources]]
+        tarball_hash = "sha256:c7d7a7f137026be5d1230460e98e5c6911a3f45ccc712e438f2357a0967ea915"
+        url = "https://github.com/JuliaBinaryWrappers/PCRE2_16_32_jll.jl/releases/download/PCRE2_16_32-v10.50.0/PCRE2_16_32-build_log.v10.50.0.powerpc64le-linux-gnu.tar.gz"
+
+    [[builds.sources]]
+    treehash = "sha1:5fd0201b36a6a0b7c092b64fb9993e1eb87c91f2"
+    url = "https://github.com/PCRE2Project/pcre2/releases/download/pcre2-10.50/pcre2-10.50.tar.bz2"
+
+    [builds.callback_defs]
+[[builds]]
+name = "PCRE2_16_32"
+platform = "riscv64-linux-gnu"
+deps = []
+lazy = "false"
+src_version = "10.50.0"
+
+    [builds.artifact]
+    treehash = "sha1:294b079a4603b99e6db262839b60635bc0a2c3b7"
+
+        [[builds.artifact.download_sources]]
+        tarball_hash = "sha256:ba4d484ad6591f8b9762b87f83285dcd7f664a8979c0e6fe0f58879a94e711ec"
+        url = "https://github.com/JuliaBinaryWrappers/PCRE2_16_32_jll.jl/releases/download/PCRE2_16_32-v10.50.0/PCRE2_16_32.v10.50.0.riscv64-linux-gnu.tar.gz"
+
+    [[builds.licenses]]
+    filename = "LICENCE.md"
+    license_type = "BSD-3-Clause"
+    license_text = """PCRE2 Licence\n=============\n\n| SPDX-License-Identifier: | BSD-3-Clause WITH PCRE2-exception |\n|---------|-------|\n\nPCRE2 is a library of functions to support regular expressions whose syntax\nand semantics are as close as possible to those of the Perl 5 language.\n\nReleases 10.00 and above of PCRE2 are distributed under the terms of the \"BSD\"\nlicence, as specified below, with one exemption for certain binary\nredistributions. The documentation for PCRE2, supplied in the \"doc\" directory,\nis distributed under the same terms as the software itself. The data in the\ntestdata directory is not copyrighted and is in the public domain.\n\nThe basic library functions are written in C and are freestanding. Also\nincluded in the distribution is a just-in-time compiler that can be used to\noptimize pattern matching. This is an optional feature that can be omitted when\nthe library is built. The just-in-time compiler is separately licensed under the\n\"2-clause BSD\" licence.\n\n\nCOPYRIGHT\n---------\n\n### The basic library functions\n\n    Written by:       Philip Hazel\n    Email local part: Philip.Hazel\n    Email domain:     gmail.com\n\n    Retired from University of Cambridge Computing Service,\n    Cambridge, England.\n\n    Copyright (c) 1997-2007 University of Cambridge\n    Copyright (c) 2007-2024 Philip Hazel\n    All rights reserved.\n\n### PCRE2 Just-In-Time compilation support\n\n    Written by:       Zoltan Herczeg\n    Email local part: hzmester\n    Email domain:     freemail.hu\n\n    Copyright (c) 2010-2024 Zoltan Herczeg\n    All rights reserved.\n\n### Stack-less Just-In-Time compiler\n\n    Written by:       Zoltan Herczeg\n    Email local part: hzmester\n    Email domain:     freemail.hu\n\n    Copyright (c) 2009-2024 Zoltan Herczeg\n    All rights reserved.\n\nThe code in the `deps/sljit` directory has its own LICENSE file.\n\n### All other contributions\n\nMany other contributors have participated in the authorship of PCRE2. As PCRE2\nhas never required a Contributor Licensing Agreement, or other copyright\nassignment agreement, all contributions have copyright retained by each\noriginal contributor or their employer.\n\n\nTHE \"BSD\" LICENCE\n-----------------\n\nRedistribution and use in source and binary forms, with or without\nmodification, are permitted provided that the following conditions are met:\n\n* Redistributions of source code must retain the above copyright notices,\n  this list of conditions and the following disclaimer.\n\n* Redistributions in binary form must reproduce the above copyright\n  notices, this list of conditions and the following disclaimer in the\n  documentation and/or other materials provided with the distribution.\n\n* Neither the name of the University of Cambridge nor the names of any\n  contributors may be used to endorse or promote products derived from this\n  software without specific prior written permission.\n\nTHIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS \"AS IS\"\nAND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE\nIMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE\nARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE\nLIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR\nCONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF\nSUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS\nINTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN\nCONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE)\nARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE\nPOSSIBILITY OF SUCH DAMAGE.\n\n\nEXEMPTION FOR BINARY LIBRARY-LIKE PACKAGES\n------------------------------------------\n\nThe second condition in the BSD licence (covering binary redistributions) does\nnot apply all the way down a chain of software. If binary package A includes\nPCRE2, it must respect the condition, but if package B is software that\nincludes package A, the condition is not imposed on package B unless it uses\nPCRE2 independently.\n"""
+
+    [[builds.products]]
+    flags = ["RTLD_DEEPBIND", "RTLD_LAZY"]
+    path = "lib/libpcre2-16.so.0.17.0"
+    linkage = "dynamic"
+    type = "library"
+    name = "libpcre2_16"
+    soname = "libpcre2-16.so.0"
+    system_deps = ["c"]
+    deps = []
+    [[builds.products]]
+    flags = ["RTLD_DEEPBIND", "RTLD_LAZY"]
+    path = "lib/libpcre2-32.so.0.17.0"
+    linkage = "dynamic"
+    type = "library"
+    name = "libpcre2_32"
+    soname = "libpcre2-32.so.0"
+    system_deps = ["c"]
+    deps = []
+
+    [builds.auxilliary_artifacts.extract_log]
+    treehash = "sha1:c6239acfac58748f476e999781f0785d6f9a9360"
+
+        [[builds.auxilliary_artifacts.extract_log.download_sources]]
+        tarball_hash = "sha256:6d59c9e5439911cbabf1d4b8dadfc83b922845856c3ce695e4b5fcde1f81419f"
+        url = "https://github.com/JuliaBinaryWrappers/PCRE2_16_32_jll.jl/releases/download/PCRE2_16_32-v10.50.0/PCRE2_16_32-extract_log.v10.50.0.riscv64-linux-gnu.tar.gz"
+
+    [builds.auxilliary_artifacts.build_log]
+    treehash = "sha1:94eaf0a2712801ba4c3ccf6ffc01d3c6162265c4"
+
+        [[builds.auxilliary_artifacts.build_log.download_sources]]
+        tarball_hash = "sha256:15e4acabf66baa8a7a411c15fddf3f85ad82a3c0188753936bacbbcffc41359b"
+        url = "https://github.com/JuliaBinaryWrappers/PCRE2_16_32_jll.jl/releases/download/PCRE2_16_32-v10.50.0/PCRE2_16_32-build_log.v10.50.0.riscv64-linux-gnu.tar.gz"
+
+    [[builds.sources]]
+    treehash = "sha1:5fd0201b36a6a0b7c092b64fb9993e1eb87c91f2"
+    url = "https://github.com/PCRE2Project/pcre2/releases/download/pcre2-10.50/pcre2-10.50.tar.bz2"
+
+    [builds.callback_defs]
+[[builds]]
+name = "PCRE2_16_32"
+platform = "x86_64-linux-musl"
+deps = []
+lazy = "false"
+src_version = "10.50.0"
+
+    [builds.artifact]
+    treehash = "sha1:503120fbd772afabba7443f9ddc31bfeb118b1a9"
+
+        [[builds.artifact.download_sources]]
+        tarball_hash = "sha256:885e374063762178f41aa3823faf51203d0b35e8cbb07a0d93e4165ba4dcfafd"
+        url = "https://github.com/JuliaBinaryWrappers/PCRE2_16_32_jll.jl/releases/download/PCRE2_16_32-v10.50.0/PCRE2_16_32.v10.50.0.x86_64-linux-musl.tar.gz"
+
+    [[builds.licenses]]
+    filename = "LICENCE.md"
+    license_type = "BSD-3-Clause"
+    license_text = """PCRE2 Licence\n=============\n\n| SPDX-License-Identifier: | BSD-3-Clause WITH PCRE2-exception |\n|---------|-------|\n\nPCRE2 is a library of functions to support regular expressions whose syntax\nand semantics are as close as possible to those of the Perl 5 language.\n\nReleases 10.00 and above of PCRE2 are distributed under the terms of the \"BSD\"\nlicence, as specified below, with one exemption for certain binary\nredistributions. The documentation for PCRE2, supplied in the \"doc\" directory,\nis distributed under the same terms as the software itself. The data in the\ntestdata directory is not copyrighted and is in the public domain.\n\nThe basic library functions are written in C and are freestanding. Also\nincluded in the distribution is a just-in-time compiler that can be used to\noptimize pattern matching. This is an optional feature that can be omitted when\nthe library is built. The just-in-time compiler is separately licensed under the\n\"2-clause BSD\" licence.\n\n\nCOPYRIGHT\n---------\n\n### The basic library functions\n\n    Written by:       Philip Hazel\n    Email local part: Philip.Hazel\n    Email domain:     gmail.com\n\n    Retired from University of Cambridge Computing Service,\n    Cambridge, England.\n\n    Copyright (c) 1997-2007 University of Cambridge\n    Copyright (c) 2007-2024 Philip Hazel\n    All rights reserved.\n\n### PCRE2 Just-In-Time compilation support\n\n    Written by:       Zoltan Herczeg\n    Email local part: hzmester\n    Email domain:     freemail.hu\n\n    Copyright (c) 2010-2024 Zoltan Herczeg\n    All rights reserved.\n\n### Stack-less Just-In-Time compiler\n\n    Written by:       Zoltan Herczeg\n    Email local part: hzmester\n    Email domain:     freemail.hu\n\n    Copyright (c) 2009-2024 Zoltan Herczeg\n    All rights reserved.\n\nThe code in the `deps/sljit` directory has its own LICENSE file.\n\n### All other contributions\n\nMany other contributors have participated in the authorship of PCRE2. As PCRE2\nhas never required a Contributor Licensing Agreement, or other copyright\nassignment agreement, all contributions have copyright retained by each\noriginal contributor or their employer.\n\n\nTHE \"BSD\" LICENCE\n-----------------\n\nRedistribution and use in source and binary forms, with or without\nmodification, are permitted provided that the following conditions are met:\n\n* Redistributions of source code must retain the above copyright notices,\n  this list of conditions and the following disclaimer.\n\n* Redistributions in binary form must reproduce the above copyright\n  notices, this list of conditions and the following disclaimer in the\n  documentation and/or other materials provided with the distribution.\n\n* Neither the name of the University of Cambridge nor the names of any\n  contributors may be used to endorse or promote products derived from this\n  software without specific prior written permission.\n\nTHIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS \"AS IS\"\nAND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE\nIMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE\nARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE\nLIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR\nCONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF\nSUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS\nINTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN\nCONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE)\nARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE\nPOSSIBILITY OF SUCH DAMAGE.\n\n\nEXEMPTION FOR BINARY LIBRARY-LIKE PACKAGES\n------------------------------------------\n\nThe second condition in the BSD licence (covering binary redistributions) does\nnot apply all the way down a chain of software. If binary package A includes\nPCRE2, it must respect the condition, but if package B is software that\nincludes package A, the condition is not imposed on package B unless it uses\nPCRE2 independently.\n"""
+
+    [[builds.products]]
+    flags = ["RTLD_DEEPBIND", "RTLD_LAZY"]
+    path = "lib/libpcre2-16.so.0.17.0"
+    linkage = "dynamic"
+    type = "library"
+    name = "libpcre2_16"
+    soname = "libpcre2-16.so.0"
+    system_deps = ["c"]
+    deps = []
+    [[builds.products]]
+    flags = ["RTLD_DEEPBIND", "RTLD_LAZY"]
+    path = "lib/libpcre2-32.so.0.17.0"
+    linkage = "dynamic"
+    type = "library"
+    name = "libpcre2_32"
+    soname = "libpcre2-32.so.0"
+    system_deps = ["c"]
+    deps = []
+
+    [builds.auxilliary_artifacts.extract_log]
+    treehash = "sha1:a2896c884d3852395b6cc65bd2a1ba629c6da117"
+
+        [[builds.auxilliary_artifacts.extract_log.download_sources]]
+        tarball_hash = "sha256:d50082fe6674fba2a1a3dcf41bbf63e5ff8e0cb2739df1f581977716d09ba624"
+        url = "https://github.com/JuliaBinaryWrappers/PCRE2_16_32_jll.jl/releases/download/PCRE2_16_32-v10.50.0/PCRE2_16_32-extract_log.v10.50.0.x86_64-linux-musl.tar.gz"
+
+    [builds.auxilliary_artifacts.build_log]
+    treehash = "sha1:f84914c873074d1b343b472a6a86cc3323741046"
+
+        [[builds.auxilliary_artifacts.build_log.download_sources]]
+        tarball_hash = "sha256:38c6c5cd4998b06ca3942fc6e66acf7d8892d7e8109e5571b01cac7a1a151ff8"
+        url = "https://github.com/JuliaBinaryWrappers/PCRE2_16_32_jll.jl/releases/download/PCRE2_16_32-v10.50.0/PCRE2_16_32-build_log.v10.50.0.x86_64-linux-musl.tar.gz"
+
+    [[builds.sources]]
+    treehash = "sha1:5fd0201b36a6a0b7c092b64fb9993e1eb87c91f2"
+    url = "https://github.com/PCRE2Project/pcre2/releases/download/pcre2-10.50/pcre2-10.50.tar.bz2"
+
+    [builds.callback_defs]
+[[builds]]
+name = "PCRE2_16_32"
+platform = "i686-linux-musl"
+deps = []
+lazy = "false"
+src_version = "10.50.0"
+
+    [builds.artifact]
+    treehash = "sha1:0f3c184cd4e2ce309f5caec5892cee907ef353ff"
+
+        [[builds.artifact.download_sources]]
+        tarball_hash = "sha256:68144cd4d81af4510c98a075ea7fc13a3b84c93d4d05d2c0d5445997d6095cff"
+        url = "https://github.com/JuliaBinaryWrappers/PCRE2_16_32_jll.jl/releases/download/PCRE2_16_32-v10.50.0/PCRE2_16_32.v10.50.0.i686-linux-musl.tar.gz"
+
+    [[builds.licenses]]
+    filename = "LICENCE.md"
+    license_type = "BSD-3-Clause"
+    license_text = """PCRE2 Licence\n=============\n\n| SPDX-License-Identifier: | BSD-3-Clause WITH PCRE2-exception |\n|---------|-------|\n\nPCRE2 is a library of functions to support regular expressions whose syntax\nand semantics are as close as possible to those of the Perl 5 language.\n\nReleases 10.00 and above of PCRE2 are distributed under the terms of the \"BSD\"\nlicence, as specified below, with one exemption for certain binary\nredistributions. The documentation for PCRE2, supplied in the \"doc\" directory,\nis distributed under the same terms as the software itself. The data in the\ntestdata directory is not copyrighted and is in the public domain.\n\nThe basic library functions are written in C and are freestanding. Also\nincluded in the distribution is a just-in-time compiler that can be used to\noptimize pattern matching. This is an optional feature that can be omitted when\nthe library is built. The just-in-time compiler is separately licensed under the\n\"2-clause BSD\" licence.\n\n\nCOPYRIGHT\n---------\n\n### The basic library functions\n\n    Written by:       Philip Hazel\n    Email local part: Philip.Hazel\n    Email domain:     gmail.com\n\n    Retired from University of Cambridge Computing Service,\n    Cambridge, England.\n\n    Copyright (c) 1997-2007 University of Cambridge\n    Copyright (c) 2007-2024 Philip Hazel\n    All rights reserved.\n\n### PCRE2 Just-In-Time compilation support\n\n    Written by:       Zoltan Herczeg\n    Email local part: hzmester\n    Email domain:     freemail.hu\n\n    Copyright (c) 2010-2024 Zoltan Herczeg\n    All rights reserved.\n\n### Stack-less Just-In-Time compiler\n\n    Written by:       Zoltan Herczeg\n    Email local part: hzmester\n    Email domain:     freemail.hu\n\n    Copyright (c) 2009-2024 Zoltan Herczeg\n    All rights reserved.\n\nThe code in the `deps/sljit` directory has its own LICENSE file.\n\n### All other contributions\n\nMany other contributors have participated in the authorship of PCRE2. As PCRE2\nhas never required a Contributor Licensing Agreement, or other copyright\nassignment agreement, all contributions have copyright retained by each\noriginal contributor or their employer.\n\n\nTHE \"BSD\" LICENCE\n-----------------\n\nRedistribution and use in source and binary forms, with or without\nmodification, are permitted provided that the following conditions are met:\n\n* Redistributions of source code must retain the above copyright notices,\n  this list of conditions and the following disclaimer.\n\n* Redistributions in binary form must reproduce the above copyright\n  notices, this list of conditions and the following disclaimer in the\n  documentation and/or other materials provided with the distribution.\n\n* Neither the name of the University of Cambridge nor the names of any\n  contributors may be used to endorse or promote products derived from this\n  software without specific prior written permission.\n\nTHIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS \"AS IS\"\nAND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE\nIMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE\nARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE\nLIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR\nCONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF\nSUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS\nINTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN\nCONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE)\nARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE\nPOSSIBILITY OF SUCH DAMAGE.\n\n\nEXEMPTION FOR BINARY LIBRARY-LIKE PACKAGES\n------------------------------------------\n\nThe second condition in the BSD licence (covering binary redistributions) does\nnot apply all the way down a chain of software. If binary package A includes\nPCRE2, it must respect the condition, but if package B is software that\nincludes package A, the condition is not imposed on package B unless it uses\nPCRE2 independently.\n"""
+
+    [[builds.products]]
+    flags = ["RTLD_DEEPBIND", "RTLD_LAZY"]
+    path = "lib/libpcre2-16.so.0.17.0"
+    linkage = "dynamic"
+    type = "library"
+    name = "libpcre2_16"
+    soname = "libpcre2-16.so.0"
+    system_deps = ["c"]
+    deps = []
+    [[builds.products]]
+    flags = ["RTLD_DEEPBIND", "RTLD_LAZY"]
+    path = "lib/libpcre2-32.so.0.17.0"
+    linkage = "dynamic"
+    type = "library"
+    name = "libpcre2_32"
+    soname = "libpcre2-32.so.0"
+    system_deps = ["c"]
+    deps = []
+
+    [builds.auxilliary_artifacts.extract_log]
+    treehash = "sha1:e2e57088228674564bd4a7d4a0aeb5766a38e581"
+
+        [[builds.auxilliary_artifacts.extract_log.download_sources]]
+        tarball_hash = "sha256:850d8d37f71a73f0ff012e58c3d0519271d78d88008b88717a7d64c529c80dff"
+        url = "https://github.com/JuliaBinaryWrappers/PCRE2_16_32_jll.jl/releases/download/PCRE2_16_32-v10.50.0/PCRE2_16_32-extract_log.v10.50.0.i686-linux-musl.tar.gz"
+
+    [builds.auxilliary_artifacts.build_log]
+    treehash = "sha1:395b6b8f50168135344aa63f4b1d994b44252cfc"
+
+        [[builds.auxilliary_artifacts.build_log.download_sources]]
+        tarball_hash = "sha256:772d2f4298f9ac582222af074a8a356855ce6625f2889ebd3e5ff32c5e11ed9d"
+        url = "https://github.com/JuliaBinaryWrappers/PCRE2_16_32_jll.jl/releases/download/PCRE2_16_32-v10.50.0/PCRE2_16_32-build_log.v10.50.0.i686-linux-musl.tar.gz"
+
+    [[builds.sources]]
+    treehash = "sha1:5fd0201b36a6a0b7c092b64fb9993e1eb87c91f2"
+    url = "https://github.com/PCRE2Project/pcre2/releases/download/pcre2-10.50/pcre2-10.50.tar.bz2"
+
+    [builds.callback_defs]
+[[builds]]
+name = "PCRE2_16_32"
+platform = "aarch64-linux-musl"
+deps = []
+lazy = "false"
+src_version = "10.50.0"
+
+    [builds.artifact]
+    treehash = "sha1:17dae3aa8c94c7e0eccf8345330f2cd40a54c18f"
+
+        [[builds.artifact.download_sources]]
+        tarball_hash = "sha256:71f1b5d9f3823dd09ac60a37cf8a3fff93748827a8b8b8e3ac3ba8758b721234"
+        url = "https://github.com/JuliaBinaryWrappers/PCRE2_16_32_jll.jl/releases/download/PCRE2_16_32-v10.50.0/PCRE2_16_32.v10.50.0.aarch64-linux-musl.tar.gz"
+
+    [[builds.licenses]]
+    filename = "LICENCE.md"
+    license_type = "BSD-3-Clause"
+    license_text = """PCRE2 Licence\n=============\n\n| SPDX-License-Identifier: | BSD-3-Clause WITH PCRE2-exception |\n|---------|-------|\n\nPCRE2 is a library of functions to support regular expressions whose syntax\nand semantics are as close as possible to those of the Perl 5 language.\n\nReleases 10.00 and above of PCRE2 are distributed under the terms of the \"BSD\"\nlicence, as specified below, with one exemption for certain binary\nredistributions. The documentation for PCRE2, supplied in the \"doc\" directory,\nis distributed under the same terms as the software itself. The data in the\ntestdata directory is not copyrighted and is in the public domain.\n\nThe basic library functions are written in C and are freestanding. Also\nincluded in the distribution is a just-in-time compiler that can be used to\noptimize pattern matching. This is an optional feature that can be omitted when\nthe library is built. The just-in-time compiler is separately licensed under the\n\"2-clause BSD\" licence.\n\n\nCOPYRIGHT\n---------\n\n### The basic library functions\n\n    Written by:       Philip Hazel\n    Email local part: Philip.Hazel\n    Email domain:     gmail.com\n\n    Retired from University of Cambridge Computing Service,\n    Cambridge, England.\n\n    Copyright (c) 1997-2007 University of Cambridge\n    Copyright (c) 2007-2024 Philip Hazel\n    All rights reserved.\n\n### PCRE2 Just-In-Time compilation support\n\n    Written by:       Zoltan Herczeg\n    Email local part: hzmester\n    Email domain:     freemail.hu\n\n    Copyright (c) 2010-2024 Zoltan Herczeg\n    All rights reserved.\n\n### Stack-less Just-In-Time compiler\n\n    Written by:       Zoltan Herczeg\n    Email local part: hzmester\n    Email domain:     freemail.hu\n\n    Copyright (c) 2009-2024 Zoltan Herczeg\n    All rights reserved.\n\nThe code in the `deps/sljit` directory has its own LICENSE file.\n\n### All other contributions\n\nMany other contributors have participated in the authorship of PCRE2. As PCRE2\nhas never required a Contributor Licensing Agreement, or other copyright\nassignment agreement, all contributions have copyright retained by each\noriginal contributor or their employer.\n\n\nTHE \"BSD\" LICENCE\n-----------------\n\nRedistribution and use in source and binary forms, with or without\nmodification, are permitted provided that the following conditions are met:\n\n* Redistributions of source code must retain the above copyright notices,\n  this list of conditions and the following disclaimer.\n\n* Redistributions in binary form must reproduce the above copyright\n  notices, this list of conditions and the following disclaimer in the\n  documentation and/or other materials provided with the distribution.\n\n* Neither the name of the University of Cambridge nor the names of any\n  contributors may be used to endorse or promote products derived from this\n  software without specific prior written permission.\n\nTHIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS \"AS IS\"\nAND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE\nIMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE\nARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE\nLIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR\nCONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF\nSUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS\nINTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN\nCONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE)\nARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE\nPOSSIBILITY OF SUCH DAMAGE.\n\n\nEXEMPTION FOR BINARY LIBRARY-LIKE PACKAGES\n------------------------------------------\n\nThe second condition in the BSD licence (covering binary redistributions) does\nnot apply all the way down a chain of software. If binary package A includes\nPCRE2, it must respect the condition, but if package B is software that\nincludes package A, the condition is not imposed on package B unless it uses\nPCRE2 independently.\n"""
+
+    [[builds.products]]
+    flags = ["RTLD_DEEPBIND", "RTLD_LAZY"]
+    path = "lib/libpcre2-16.so.0.17.0"
+    linkage = "dynamic"
+    type = "library"
+    name = "libpcre2_16"
+    soname = "libpcre2-16.so.0"
+    system_deps = ["c"]
+    deps = []
+    [[builds.products]]
+    flags = ["RTLD_DEEPBIND", "RTLD_LAZY"]
+    path = "lib/libpcre2-32.so.0.17.0"
+    linkage = "dynamic"
+    type = "library"
+    name = "libpcre2_32"
+    soname = "libpcre2-32.so.0"
+    system_deps = ["c"]
+    deps = []
+
+    [builds.auxilliary_artifacts.extract_log]
+    treehash = "sha1:93c1a15414509371f0bef526828d3abd63de6a0f"
+
+        [[builds.auxilliary_artifacts.extract_log.download_sources]]
+        tarball_hash = "sha256:a09f289437e3846e0cafc1313a4e824c86cccb57c305d5f5a0939cba4c33fa02"
+        url = "https://github.com/JuliaBinaryWrappers/PCRE2_16_32_jll.jl/releases/download/PCRE2_16_32-v10.50.0/PCRE2_16_32-extract_log.v10.50.0.aarch64-linux-musl.tar.gz"
+
+    [builds.auxilliary_artifacts.build_log]
+    treehash = "sha1:e99150b49ffed2c66357f9cc1dbbd0416807a5a9"
+
+        [[builds.auxilliary_artifacts.build_log.download_sources]]
+        tarball_hash = "sha256:22915b528f9dd7b45c2cc1de18a2b70fe720bf76075110d58d14b466b5682b4b"
+        url = "https://github.com/JuliaBinaryWrappers/PCRE2_16_32_jll.jl/releases/download/PCRE2_16_32-v10.50.0/PCRE2_16_32-build_log.v10.50.0.aarch64-linux-musl.tar.gz"
+
+    [[builds.sources]]
+    treehash = "sha1:5fd0201b36a6a0b7c092b64fb9993e1eb87c91f2"
+    url = "https://github.com/PCRE2Project/pcre2/releases/download/pcre2-10.50/pcre2-10.50.tar.bz2"
+
+    [builds.callback_defs]
+[[builds]]
+name = "PCRE2_16_32"
+platform = "armv6l-linux-musleabihf"
+deps = []
+lazy = "false"
+src_version = "10.50.0"
+
+    [builds.artifact]
+    treehash = "sha1:8f0f71090e980ae4f161fe5fb1ceac51fa5e399b"
+
+        [[builds.artifact.download_sources]]
+        tarball_hash = "sha256:71ffb31cfef3650e220944c4346f28333e6cfe3e6d1a7379f32dc7be38bdc9fd"
+        url = "https://github.com/JuliaBinaryWrappers/PCRE2_16_32_jll.jl/releases/download/PCRE2_16_32-v10.50.0/PCRE2_16_32.v10.50.0.armv6l-linux-musleabihf.tar.gz"
+
+    [[builds.licenses]]
+    filename = "LICENCE.md"
+    license_type = "BSD-3-Clause"
+    license_text = """PCRE2 Licence\n=============\n\n| SPDX-License-Identifier: | BSD-3-Clause WITH PCRE2-exception |\n|---------|-------|\n\nPCRE2 is a library of functions to support regular expressions whose syntax\nand semantics are as close as possible to those of the Perl 5 language.\n\nReleases 10.00 and above of PCRE2 are distributed under the terms of the \"BSD\"\nlicence, as specified below, with one exemption for certain binary\nredistributions. The documentation for PCRE2, supplied in the \"doc\" directory,\nis distributed under the same terms as the software itself. The data in the\ntestdata directory is not copyrighted and is in the public domain.\n\nThe basic library functions are written in C and are freestanding. Also\nincluded in the distribution is a just-in-time compiler that can be used to\noptimize pattern matching. This is an optional feature that can be omitted when\nthe library is built. The just-in-time compiler is separately licensed under the\n\"2-clause BSD\" licence.\n\n\nCOPYRIGHT\n---------\n\n### The basic library functions\n\n    Written by:       Philip Hazel\n    Email local part: Philip.Hazel\n    Email domain:     gmail.com\n\n    Retired from University of Cambridge Computing Service,\n    Cambridge, England.\n\n    Copyright (c) 1997-2007 University of Cambridge\n    Copyright (c) 2007-2024 Philip Hazel\n    All rights reserved.\n\n### PCRE2 Just-In-Time compilation support\n\n    Written by:       Zoltan Herczeg\n    Email local part: hzmester\n    Email domain:     freemail.hu\n\n    Copyright (c) 2010-2024 Zoltan Herczeg\n    All rights reserved.\n\n### Stack-less Just-In-Time compiler\n\n    Written by:       Zoltan Herczeg\n    Email local part: hzmester\n    Email domain:     freemail.hu\n\n    Copyright (c) 2009-2024 Zoltan Herczeg\n    All rights reserved.\n\nThe code in the `deps/sljit` directory has its own LICENSE file.\n\n### All other contributions\n\nMany other contributors have participated in the authorship of PCRE2. As PCRE2\nhas never required a Contributor Licensing Agreement, or other copyright\nassignment agreement, all contributions have copyright retained by each\noriginal contributor or their employer.\n\n\nTHE \"BSD\" LICENCE\n-----------------\n\nRedistribution and use in source and binary forms, with or without\nmodification, are permitted provided that the following conditions are met:\n\n* Redistributions of source code must retain the above copyright notices,\n  this list of conditions and the following disclaimer.\n\n* Redistributions in binary form must reproduce the above copyright\n  notices, this list of conditions and the following disclaimer in the\n  documentation and/or other materials provided with the distribution.\n\n* Neither the name of the University of Cambridge nor the names of any\n  contributors may be used to endorse or promote products derived from this\n  software without specific prior written permission.\n\nTHIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS \"AS IS\"\nAND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE\nIMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE\nARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE\nLIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR\nCONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF\nSUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS\nINTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN\nCONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE)\nARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE\nPOSSIBILITY OF SUCH DAMAGE.\n\n\nEXEMPTION FOR BINARY LIBRARY-LIKE PACKAGES\n------------------------------------------\n\nThe second condition in the BSD licence (covering binary redistributions) does\nnot apply all the way down a chain of software. If binary package A includes\nPCRE2, it must respect the condition, but if package B is software that\nincludes package A, the condition is not imposed on package B unless it uses\nPCRE2 independently.\n"""
+
+    [[builds.products]]
+    flags = ["RTLD_DEEPBIND", "RTLD_LAZY"]
+    path = "lib/libpcre2-16.so.0.17.0"
+    linkage = "dynamic"
+    type = "library"
+    name = "libpcre2_16"
+    soname = "libpcre2-16.so.0"
+    system_deps = ["c"]
+    deps = []
+    [[builds.products]]
+    flags = ["RTLD_DEEPBIND", "RTLD_LAZY"]
+    path = "lib/libpcre2-32.so.0.17.0"
+    linkage = "dynamic"
+    type = "library"
+    name = "libpcre2_32"
+    soname = "libpcre2-32.so.0"
+    system_deps = ["c"]
+    deps = []
+
+    [builds.auxilliary_artifacts.extract_log]
+    treehash = "sha1:ffce9e7c46448b6f656b82663d46d34bfd0ed6df"
+
+        [[builds.auxilliary_artifacts.extract_log.download_sources]]
+        tarball_hash = "sha256:80f884432e123b9544b657d4e884fa3031362bf92fcb6e207c540fc763b268d6"
+        url = "https://github.com/JuliaBinaryWrappers/PCRE2_16_32_jll.jl/releases/download/PCRE2_16_32-v10.50.0/PCRE2_16_32-extract_log.v10.50.0.armv6l-linux-musleabihf.tar.gz"
+
+    [builds.auxilliary_artifacts.build_log]
+    treehash = "sha1:a406ee2ae016cac3545bca0c728ec19c5f498f3d"
+
+        [[builds.auxilliary_artifacts.build_log.download_sources]]
+        tarball_hash = "sha256:13c0b5b61ceeaddfe0574c7ff6938446c42d2836a46cfcd918fd93ccfc782b42"
+        url = "https://github.com/JuliaBinaryWrappers/PCRE2_16_32_jll.jl/releases/download/PCRE2_16_32-v10.50.0/PCRE2_16_32-build_log.v10.50.0.armv6l-linux-musleabihf.tar.gz"
+
+    [[builds.sources]]
+    treehash = "sha1:5fd0201b36a6a0b7c092b64fb9993e1eb87c91f2"
+    url = "https://github.com/PCRE2Project/pcre2/releases/download/pcre2-10.50/pcre2-10.50.tar.bz2"
+
+    [builds.callback_defs]
+[[builds]]
+name = "PCRE2_16_32"
+platform = "armv7l-linux-musleabihf"
+deps = []
+lazy = "false"
+src_version = "10.50.0"
+
+    [builds.artifact]
+    treehash = "sha1:f7ed085b585ebb92e77690b772c547c9a4a74425"
+
+        [[builds.artifact.download_sources]]
+        tarball_hash = "sha256:89d891ea13fb864048d132ac6d6fc5cee56ac2310cb62f7bae83dff0e1d43acc"
+        url = "https://github.com/JuliaBinaryWrappers/PCRE2_16_32_jll.jl/releases/download/PCRE2_16_32-v10.50.0/PCRE2_16_32.v10.50.0.armv7l-linux-musleabihf.tar.gz"
+
+    [[builds.licenses]]
+    filename = "LICENCE.md"
+    license_type = "BSD-3-Clause"
+    license_text = """PCRE2 Licence\n=============\n\n| SPDX-License-Identifier: | BSD-3-Clause WITH PCRE2-exception |\n|---------|-------|\n\nPCRE2 is a library of functions to support regular expressions whose syntax\nand semantics are as close as possible to those of the Perl 5 language.\n\nReleases 10.00 and above of PCRE2 are distributed under the terms of the \"BSD\"\nlicence, as specified below, with one exemption for certain binary\nredistributions. The documentation for PCRE2, supplied in the \"doc\" directory,\nis distributed under the same terms as the software itself. The data in the\ntestdata directory is not copyrighted and is in the public domain.\n\nThe basic library functions are written in C and are freestanding. Also\nincluded in the distribution is a just-in-time compiler that can be used to\noptimize pattern matching. This is an optional feature that can be omitted when\nthe library is built. The just-in-time compiler is separately licensed under the\n\"2-clause BSD\" licence.\n\n\nCOPYRIGHT\n---------\n\n### The basic library functions\n\n    Written by:       Philip Hazel\n    Email local part: Philip.Hazel\n    Email domain:     gmail.com\n\n    Retired from University of Cambridge Computing Service,\n    Cambridge, England.\n\n    Copyright (c) 1997-2007 University of Cambridge\n    Copyright (c) 2007-2024 Philip Hazel\n    All rights reserved.\n\n### PCRE2 Just-In-Time compilation support\n\n    Written by:       Zoltan Herczeg\n    Email local part: hzmester\n    Email domain:     freemail.hu\n\n    Copyright (c) 2010-2024 Zoltan Herczeg\n    All rights reserved.\n\n### Stack-less Just-In-Time compiler\n\n    Written by:       Zoltan Herczeg\n    Email local part: hzmester\n    Email domain:     freemail.hu\n\n    Copyright (c) 2009-2024 Zoltan Herczeg\n    All rights reserved.\n\nThe code in the `deps/sljit` directory has its own LICENSE file.\n\n### All other contributions\n\nMany other contributors have participated in the authorship of PCRE2. As PCRE2\nhas never required a Contributor Licensing Agreement, or other copyright\nassignment agreement, all contributions have copyright retained by each\noriginal contributor or their employer.\n\n\nTHE \"BSD\" LICENCE\n-----------------\n\nRedistribution and use in source and binary forms, with or without\nmodification, are permitted provided that the following conditions are met:\n\n* Redistributions of source code must retain the above copyright notices,\n  this list of conditions and the following disclaimer.\n\n* Redistributions in binary form must reproduce the above copyright\n  notices, this list of conditions and the following disclaimer in the\n  documentation and/or other materials provided with the distribution.\n\n* Neither the name of the University of Cambridge nor the names of any\n  contributors may be used to endorse or promote products derived from this\n  software without specific prior written permission.\n\nTHIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS \"AS IS\"\nAND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE\nIMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE\nARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE\nLIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR\nCONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF\nSUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS\nINTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN\nCONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE)\nARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE\nPOSSIBILITY OF SUCH DAMAGE.\n\n\nEXEMPTION FOR BINARY LIBRARY-LIKE PACKAGES\n------------------------------------------\n\nThe second condition in the BSD licence (covering binary redistributions) does\nnot apply all the way down a chain of software. If binary package A includes\nPCRE2, it must respect the condition, but if package B is software that\nincludes package A, the condition is not imposed on package B unless it uses\nPCRE2 independently.\n"""
+
+    [[builds.products]]
+    flags = ["RTLD_DEEPBIND", "RTLD_LAZY"]
+    path = "lib/libpcre2-16.so.0.17.0"
+    linkage = "dynamic"
+    type = "library"
+    name = "libpcre2_16"
+    soname = "libpcre2-16.so.0"
+    system_deps = ["c"]
+    deps = []
+    [[builds.products]]
+    flags = ["RTLD_DEEPBIND", "RTLD_LAZY"]
+    path = "lib/libpcre2-32.so.0.17.0"
+    linkage = "dynamic"
+    type = "library"
+    name = "libpcre2_32"
+    soname = "libpcre2-32.so.0"
+    system_deps = ["c"]
+    deps = []
+
+    [builds.auxilliary_artifacts.extract_log]
+    treehash = "sha1:edb41648b97fe14018d8ab26b4a53e0573d88f60"
+
+        [[builds.auxilliary_artifacts.extract_log.download_sources]]
+        tarball_hash = "sha256:d4dff105b6decf040f36f4f1e236ada699d18db3b7b4e978feddf729eda72cfe"
+        url = "https://github.com/JuliaBinaryWrappers/PCRE2_16_32_jll.jl/releases/download/PCRE2_16_32-v10.50.0/PCRE2_16_32-extract_log.v10.50.0.armv7l-linux-musleabihf.tar.gz"
+
+    [builds.auxilliary_artifacts.build_log]
+    treehash = "sha1:ff08577fba991b0003b9cd25d9fd17093c1eb7df"
+
+        [[builds.auxilliary_artifacts.build_log.download_sources]]
+        tarball_hash = "sha256:d9e375a7640f120613a93c35bc415567f1d56204fbae74e5585098ddf8a69654"
+        url = "https://github.com/JuliaBinaryWrappers/PCRE2_16_32_jll.jl/releases/download/PCRE2_16_32-v10.50.0/PCRE2_16_32-build_log.v10.50.0.armv7l-linux-musleabihf.tar.gz"
+
+    [[builds.sources]]
+    treehash = "sha1:5fd0201b36a6a0b7c092b64fb9993e1eb87c91f2"
+    url = "https://github.com/PCRE2Project/pcre2/releases/download/pcre2-10.50/pcre2-10.50.tar.bz2"
+
+    [builds.callback_defs]
+[[builds]]
+name = "PCRE2_16_32"
+platform = "x86_64-w64-mingw32"
+deps = []
+lazy = "false"
+src_version = "10.50.0"
+
+    [builds.artifact]
+    treehash = "sha1:fa2cfb5ff5020258496a29a62e415e66dd65f7bf"
+
+        [[builds.artifact.download_sources]]
+        tarball_hash = "sha256:a3af6fbc5916f0c8340f618f7bd7ee38f54d022c185261aebb1f147cde1bdc08"
+        url = "https://github.com/JuliaBinaryWrappers/PCRE2_16_32_jll.jl/releases/download/PCRE2_16_32-v10.50.0/PCRE2_16_32.v10.50.0.x86_64-w64-mingw32.tar.gz"
+
+    [[builds.licenses]]
+    filename = "LICENCE.md"
+    license_type = "BSD-3-Clause"
+    license_text = """PCRE2 Licence\n=============\n\n| SPDX-License-Identifier: | BSD-3-Clause WITH PCRE2-exception |\n|---------|-------|\n\nPCRE2 is a library of functions to support regular expressions whose syntax\nand semantics are as close as possible to those of the Perl 5 language.\n\nReleases 10.00 and above of PCRE2 are distributed under the terms of the \"BSD\"\nlicence, as specified below, with one exemption for certain binary\nredistributions. The documentation for PCRE2, supplied in the \"doc\" directory,\nis distributed under the same terms as the software itself. The data in the\ntestdata directory is not copyrighted and is in the public domain.\n\nThe basic library functions are written in C and are freestanding. Also\nincluded in the distribution is a just-in-time compiler that can be used to\noptimize pattern matching. This is an optional feature that can be omitted when\nthe library is built. The just-in-time compiler is separately licensed under the\n\"2-clause BSD\" licence.\n\n\nCOPYRIGHT\n---------\n\n### The basic library functions\n\n    Written by:       Philip Hazel\n    Email local part: Philip.Hazel\n    Email domain:     gmail.com\n\n    Retired from University of Cambridge Computing Service,\n    Cambridge, England.\n\n    Copyright (c) 1997-2007 University of Cambridge\n    Copyright (c) 2007-2024 Philip Hazel\n    All rights reserved.\n\n### PCRE2 Just-In-Time compilation support\n\n    Written by:       Zoltan Herczeg\n    Email local part: hzmester\n    Email domain:     freemail.hu\n\n    Copyright (c) 2010-2024 Zoltan Herczeg\n    All rights reserved.\n\n### Stack-less Just-In-Time compiler\n\n    Written by:       Zoltan Herczeg\n    Email local part: hzmester\n    Email domain:     freemail.hu\n\n    Copyright (c) 2009-2024 Zoltan Herczeg\n    All rights reserved.\n\nThe code in the `deps/sljit` directory has its own LICENSE file.\n\n### All other contributions\n\nMany other contributors have participated in the authorship of PCRE2. As PCRE2\nhas never required a Contributor Licensing Agreement, or other copyright\nassignment agreement, all contributions have copyright retained by each\noriginal contributor or their employer.\n\n\nTHE \"BSD\" LICENCE\n-----------------\n\nRedistribution and use in source and binary forms, with or without\nmodification, are permitted provided that the following conditions are met:\n\n* Redistributions of source code must retain the above copyright notices,\n  this list of conditions and the following disclaimer.\n\n* Redistributions in binary form must reproduce the above copyright\n  notices, this list of conditions and the following disclaimer in the\n  documentation and/or other materials provided with the distribution.\n\n* Neither the name of the University of Cambridge nor the names of any\n  contributors may be used to endorse or promote products derived from this\n  software without specific prior written permission.\n\nTHIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS \"AS IS\"\nAND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE\nIMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE\nARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE\nLIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR\nCONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF\nSUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS\nINTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN\nCONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE)\nARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE\nPOSSIBILITY OF SUCH DAMAGE.\n\n\nEXEMPTION FOR BINARY LIBRARY-LIKE PACKAGES\n------------------------------------------\n\nThe second condition in the BSD licence (covering binary redistributions) does\nnot apply all the way down a chain of software. If binary package A includes\nPCRE2, it must respect the condition, but if package B is software that\nincludes package A, the condition is not imposed on package B unless it uses\nPCRE2 independently.\n"""
+
+    [[builds.products]]
+    flags = ["RTLD_DEEPBIND", "RTLD_LAZY"]
+    path = "bin/libpcre2-16-0.dll"
+    linkage = "dynamic"
+    type = "library"
+    name = "libpcre2_16"
+    soname = "libpcre2-16-0.dll"
+    system_deps = ["kernel32", "msvcrt"]
+    deps = []
+    [[builds.products]]
+    flags = ["RTLD_DEEPBIND", "RTLD_LAZY"]
+    path = "bin/libpcre2-32-0.dll"
+    linkage = "dynamic"
+    type = "library"
+    name = "libpcre2_32"
+    soname = "libpcre2-32-0.dll"
+    system_deps = ["kernel32", "msvcrt"]
+    deps = []
+
+    [builds.auxilliary_artifacts.extract_log]
+    treehash = "sha1:85e416696d144b1598cdf9e15d6075a59057e912"
+
+        [[builds.auxilliary_artifacts.extract_log.download_sources]]
+        tarball_hash = "sha256:4720931aeb09debf38bc261fc3906626d9c73e151259392432a4ac7d2856db14"
+        url = "https://github.com/JuliaBinaryWrappers/PCRE2_16_32_jll.jl/releases/download/PCRE2_16_32-v10.50.0/PCRE2_16_32-extract_log.v10.50.0.x86_64-w64-mingw32.tar.gz"
+
+    [builds.auxilliary_artifacts.build_log]
+    treehash = "sha1:ad47b43025b187451d989b3e3c17406326a1666d"
+
+        [[builds.auxilliary_artifacts.build_log.download_sources]]
+        tarball_hash = "sha256:1ad3bbf63eee2a8748a93d276b7b2bdc335b9bfa8026d925a0cd989a6c645738"
+        url = "https://github.com/JuliaBinaryWrappers/PCRE2_16_32_jll.jl/releases/download/PCRE2_16_32-v10.50.0/PCRE2_16_32-build_log.v10.50.0.x86_64-w64-mingw32.tar.gz"
+
+    [[builds.sources]]
+    treehash = "sha1:5fd0201b36a6a0b7c092b64fb9993e1eb87c91f2"
+    url = "https://github.com/PCRE2Project/pcre2/releases/download/pcre2-10.50/pcre2-10.50.tar.bz2"
+
+    [builds.callback_defs]
+[[builds]]
+name = "PCRE2_16_32"
+platform = "i686-w64-mingw32"
+deps = []
+lazy = "false"
+src_version = "10.50.0"
+
+    [builds.artifact]
+    treehash = "sha1:0753e483a6716d5b9b6dd8b2937a9cb626384159"
+
+        [[builds.artifact.download_sources]]
+        tarball_hash = "sha256:70571ab99c8faca39c1280816a80eb40c8b1800a3485b321d30e94d4b09b9878"
+        url = "https://github.com/JuliaBinaryWrappers/PCRE2_16_32_jll.jl/releases/download/PCRE2_16_32-v10.50.0/PCRE2_16_32.v10.50.0.i686-w64-mingw32.tar.gz"
+
+    [[builds.licenses]]
+    filename = "LICENCE.md"
+    license_type = "BSD-3-Clause"
+    license_text = """PCRE2 Licence\n=============\n\n| SPDX-License-Identifier: | BSD-3-Clause WITH PCRE2-exception |\n|---------|-------|\n\nPCRE2 is a library of functions to support regular expressions whose syntax\nand semantics are as close as possible to those of the Perl 5 language.\n\nReleases 10.00 and above of PCRE2 are distributed under the terms of the \"BSD\"\nlicence, as specified below, with one exemption for certain binary\nredistributions. The documentation for PCRE2, supplied in the \"doc\" directory,\nis distributed under the same terms as the software itself. The data in the\ntestdata directory is not copyrighted and is in the public domain.\n\nThe basic library functions are written in C and are freestanding. Also\nincluded in the distribution is a just-in-time compiler that can be used to\noptimize pattern matching. This is an optional feature that can be omitted when\nthe library is built. The just-in-time compiler is separately licensed under the\n\"2-clause BSD\" licence.\n\n\nCOPYRIGHT\n---------\n\n### The basic library functions\n\n    Written by:       Philip Hazel\n    Email local part: Philip.Hazel\n    Email domain:     gmail.com\n\n    Retired from University of Cambridge Computing Service,\n    Cambridge, England.\n\n    Copyright (c) 1997-2007 University of Cambridge\n    Copyright (c) 2007-2024 Philip Hazel\n    All rights reserved.\n\n### PCRE2 Just-In-Time compilation support\n\n    Written by:       Zoltan Herczeg\n    Email local part: hzmester\n    Email domain:     freemail.hu\n\n    Copyright (c) 2010-2024 Zoltan Herczeg\n    All rights reserved.\n\n### Stack-less Just-In-Time compiler\n\n    Written by:       Zoltan Herczeg\n    Email local part: hzmester\n    Email domain:     freemail.hu\n\n    Copyright (c) 2009-2024 Zoltan Herczeg\n    All rights reserved.\n\nThe code in the `deps/sljit` directory has its own LICENSE file.\n\n### All other contributions\n\nMany other contributors have participated in the authorship of PCRE2. As PCRE2\nhas never required a Contributor Licensing Agreement, or other copyright\nassignment agreement, all contributions have copyright retained by each\noriginal contributor or their employer.\n\n\nTHE \"BSD\" LICENCE\n-----------------\n\nRedistribution and use in source and binary forms, with or without\nmodification, are permitted provided that the following conditions are met:\n\n* Redistributions of source code must retain the above copyright notices,\n  this list of conditions and the following disclaimer.\n\n* Redistributions in binary form must reproduce the above copyright\n  notices, this list of conditions and the following disclaimer in the\n  documentation and/or other materials provided with the distribution.\n\n* Neither the name of the University of Cambridge nor the names of any\n  contributors may be used to endorse or promote products derived from this\n  software without specific prior written permission.\n\nTHIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS \"AS IS\"\nAND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE\nIMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE\nARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE\nLIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR\nCONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF\nSUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS\nINTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN\nCONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE)\nARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE\nPOSSIBILITY OF SUCH DAMAGE.\n\n\nEXEMPTION FOR BINARY LIBRARY-LIKE PACKAGES\n------------------------------------------\n\nThe second condition in the BSD licence (covering binary redistributions) does\nnot apply all the way down a chain of software. If binary package A includes\nPCRE2, it must respect the condition, but if package B is software that\nincludes package A, the condition is not imposed on package B unless it uses\nPCRE2 independently.\n"""
+
+    [[builds.products]]
+    flags = ["RTLD_DEEPBIND", "RTLD_LAZY"]
+    path = "bin/libpcre2-16-0.dll"
+    linkage = "dynamic"
+    type = "library"
+    name = "libpcre2_16"
+    soname = "libpcre2-16-0.dll"
+    system_deps = ["kernel32", "msvcrt"]
+    deps = []
+    [[builds.products]]
+    flags = ["RTLD_DEEPBIND", "RTLD_LAZY"]
+    path = "bin/libpcre2-32-0.dll"
+    linkage = "dynamic"
+    type = "library"
+    name = "libpcre2_32"
+    soname = "libpcre2-32-0.dll"
+    system_deps = ["kernel32", "msvcrt"]
+    deps = []
+
+    [builds.auxilliary_artifacts.extract_log]
+    treehash = "sha1:9a1486408e031bc875ea9f5d92f869ba7224e241"
+
+        [[builds.auxilliary_artifacts.extract_log.download_sources]]
+        tarball_hash = "sha256:a43471bdfbc95813725f81e6478f0c8f4a306e325c8fc87ded758cb8cba0a2cd"
+        url = "https://github.com/JuliaBinaryWrappers/PCRE2_16_32_jll.jl/releases/download/PCRE2_16_32-v10.50.0/PCRE2_16_32-extract_log.v10.50.0.i686-w64-mingw32.tar.gz"
+
+    [builds.auxilliary_artifacts.build_log]
+    treehash = "sha1:1f5f4003bf5451d74fb187273cf6d5981cdde989"
+
+        [[builds.auxilliary_artifacts.build_log.download_sources]]
+        tarball_hash = "sha256:65f9069ea8a78473aed39e6042f620b2d5ce71f6546f87c763b1d7f949c61b04"
+        url = "https://github.com/JuliaBinaryWrappers/PCRE2_16_32_jll.jl/releases/download/PCRE2_16_32-v10.50.0/PCRE2_16_32-build_log.v10.50.0.i686-w64-mingw32.tar.gz"
+
+    [[builds.sources]]
+    treehash = "sha1:5fd0201b36a6a0b7c092b64fb9993e1eb87c91f2"
+    url = "https://github.com/PCRE2Project/pcre2/releases/download/pcre2-10.50/pcre2-10.50.tar.bz2"
+
+    [builds.callback_defs]
+[[builds]]
+name = "PCRE2_16_32"
+platform = "x86_64-apple-darwin14"
+deps = []
+lazy = "false"
+src_version = "10.50.0"
+
+    [builds.artifact]
+    treehash = "sha1:d3203c2b00f765469fb6af02aaf3e0c07b95b41d"
+
+        [[builds.artifact.download_sources]]
+        tarball_hash = "sha256:8d6a8ac8e8f17d4192c4a8d7444f7d98feea0cb744b06119c569baadaaad5982"
+        url = "https://github.com/JuliaBinaryWrappers/PCRE2_16_32_jll.jl/releases/download/PCRE2_16_32-v10.50.0/PCRE2_16_32.v10.50.0.x86_64-apple-darwin14.tar.gz"
+
+    [[builds.licenses]]
+    filename = "LICENCE.md"
+    license_type = "BSD-3-Clause"
+    license_text = """PCRE2 Licence\n=============\n\n| SPDX-License-Identifier: | BSD-3-Clause WITH PCRE2-exception |\n|---------|-------|\n\nPCRE2 is a library of functions to support regular expressions whose syntax\nand semantics are as close as possible to those of the Perl 5 language.\n\nReleases 10.00 and above of PCRE2 are distributed under the terms of the \"BSD\"\nlicence, as specified below, with one exemption for certain binary\nredistributions. The documentation for PCRE2, supplied in the \"doc\" directory,\nis distributed under the same terms as the software itself. The data in the\ntestdata directory is not copyrighted and is in the public domain.\n\nThe basic library functions are written in C and are freestanding. Also\nincluded in the distribution is a just-in-time compiler that can be used to\noptimize pattern matching. This is an optional feature that can be omitted when\nthe library is built. The just-in-time compiler is separately licensed under the\n\"2-clause BSD\" licence.\n\n\nCOPYRIGHT\n---------\n\n### The basic library functions\n\n    Written by:       Philip Hazel\n    Email local part: Philip.Hazel\n    Email domain:     gmail.com\n\n    Retired from University of Cambridge Computing Service,\n    Cambridge, England.\n\n    Copyright (c) 1997-2007 University of Cambridge\n    Copyright (c) 2007-2024 Philip Hazel\n    All rights reserved.\n\n### PCRE2 Just-In-Time compilation support\n\n    Written by:       Zoltan Herczeg\n    Email local part: hzmester\n    Email domain:     freemail.hu\n\n    Copyright (c) 2010-2024 Zoltan Herczeg\n    All rights reserved.\n\n### Stack-less Just-In-Time compiler\n\n    Written by:       Zoltan Herczeg\n    Email local part: hzmester\n    Email domain:     freemail.hu\n\n    Copyright (c) 2009-2024 Zoltan Herczeg\n    All rights reserved.\n\nThe code in the `deps/sljit` directory has its own LICENSE file.\n\n### All other contributions\n\nMany other contributors have participated in the authorship of PCRE2. As PCRE2\nhas never required a Contributor Licensing Agreement, or other copyright\nassignment agreement, all contributions have copyright retained by each\noriginal contributor or their employer.\n\n\nTHE \"BSD\" LICENCE\n-----------------\n\nRedistribution and use in source and binary forms, with or without\nmodification, are permitted provided that the following conditions are met:\n\n* Redistributions of source code must retain the above copyright notices,\n  this list of conditions and the following disclaimer.\n\n* Redistributions in binary form must reproduce the above copyright\n  notices, this list of conditions and the following disclaimer in the\n  documentation and/or other materials provided with the distribution.\n\n* Neither the name of the University of Cambridge nor the names of any\n  contributors may be used to endorse or promote products derived from this\n  software without specific prior written permission.\n\nTHIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS \"AS IS\"\nAND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE\nIMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE\nARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE\nLIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR\nCONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF\nSUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS\nINTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN\nCONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE)\nARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE\nPOSSIBILITY OF SUCH DAMAGE.\n\n\nEXEMPTION FOR BINARY LIBRARY-LIKE PACKAGES\n------------------------------------------\n\nThe second condition in the BSD licence (covering binary redistributions) does\nnot apply all the way down a chain of software. If binary package A includes\nPCRE2, it must respect the condition, but if package B is software that\nincludes package A, the condition is not imposed on package B unless it uses\nPCRE2 independently.\n"""
+
+    [[builds.products]]
+    flags = ["RTLD_DEEPBIND", "RTLD_LAZY"]
+    path = "lib/libpcre2-16.0.dylib"
+    linkage = "dynamic"
+    type = "library"
+    name = "libpcre2_16"
+    soname = "@rpath/libpcre2-16.0.dylib"
+    system_deps = ["System"]
+    deps = []
+    [[builds.products]]
+    flags = ["RTLD_DEEPBIND", "RTLD_LAZY"]
+    path = "lib/libpcre2-32.0.dylib"
+    linkage = "dynamic"
+    type = "library"
+    name = "libpcre2_32"
+    soname = "@rpath/libpcre2-32.0.dylib"
+    system_deps = ["System"]
+    deps = []
+
+    [builds.auxilliary_artifacts.extract_log]
+    treehash = "sha1:33d748867183bbe55ab1d3c33e6c932b7a7a68d3"
+
+        [[builds.auxilliary_artifacts.extract_log.download_sources]]
+        tarball_hash = "sha256:515f8237975cd77a91a1addabe3ff34780be9037c6dbd81497a6ee0cee4d073f"
+        url = "https://github.com/JuliaBinaryWrappers/PCRE2_16_32_jll.jl/releases/download/PCRE2_16_32-v10.50.0/PCRE2_16_32-extract_log.v10.50.0.x86_64-apple-darwin14.tar.gz"
+
+    [builds.auxilliary_artifacts.build_log]
+    treehash = "sha1:2a3773e18dfa21ac76da4652544d0af443d51664"
+
+        [[builds.auxilliary_artifacts.build_log.download_sources]]
+        tarball_hash = "sha256:5e14e0b4c16e131c41b0d50d0adee191a5cb18c7355ac94e303d59e083fdfe27"
+        url = "https://github.com/JuliaBinaryWrappers/PCRE2_16_32_jll.jl/releases/download/PCRE2_16_32-v10.50.0/PCRE2_16_32-build_log.v10.50.0.x86_64-apple-darwin14.tar.gz"
+
+    [[builds.sources]]
+    treehash = "sha1:5fd0201b36a6a0b7c092b64fb9993e1eb87c91f2"
+    url = "https://github.com/PCRE2Project/pcre2/releases/download/pcre2-10.50/pcre2-10.50.tar.bz2"
+
+    [builds.callback_defs]
+[[builds]]
+name = "PCRE2_16_32"
+platform = "aarch64-apple-darwin20"
+deps = []
+lazy = "false"
+src_version = "10.50.0"
+
+    [builds.artifact]
+    treehash = "sha1:813acbad7eeb22e2cd9537fd747c47c296704c70"
+
+        [[builds.artifact.download_sources]]
+        tarball_hash = "sha256:5ef6ed3fc9f8fefe26122104900c6723954d8f6eaeb5350272d87a49f3c3cd47"
+        url = "https://github.com/JuliaBinaryWrappers/PCRE2_16_32_jll.jl/releases/download/PCRE2_16_32-v10.50.0/PCRE2_16_32.v10.50.0.aarch64-apple-darwin20.tar.gz"
+
+    [[builds.licenses]]
+    filename = "LICENCE.md"
+    license_type = "BSD-3-Clause"
+    license_text = """PCRE2 Licence\n=============\n\n| SPDX-License-Identifier: | BSD-3-Clause WITH PCRE2-exception |\n|---------|-------|\n\nPCRE2 is a library of functions to support regular expressions whose syntax\nand semantics are as close as possible to those of the Perl 5 language.\n\nReleases 10.00 and above of PCRE2 are distributed under the terms of the \"BSD\"\nlicence, as specified below, with one exemption for certain binary\nredistributions. The documentation for PCRE2, supplied in the \"doc\" directory,\nis distributed under the same terms as the software itself. The data in the\ntestdata directory is not copyrighted and is in the public domain.\n\nThe basic library functions are written in C and are freestanding. Also\nincluded in the distribution is a just-in-time compiler that can be used to\noptimize pattern matching. This is an optional feature that can be omitted when\nthe library is built. The just-in-time compiler is separately licensed under the\n\"2-clause BSD\" licence.\n\n\nCOPYRIGHT\n---------\n\n### The basic library functions\n\n    Written by:       Philip Hazel\n    Email local part: Philip.Hazel\n    Email domain:     gmail.com\n\n    Retired from University of Cambridge Computing Service,\n    Cambridge, England.\n\n    Copyright (c) 1997-2007 University of Cambridge\n    Copyright (c) 2007-2024 Philip Hazel\n    All rights reserved.\n\n### PCRE2 Just-In-Time compilation support\n\n    Written by:       Zoltan Herczeg\n    Email local part: hzmester\n    Email domain:     freemail.hu\n\n    Copyright (c) 2010-2024 Zoltan Herczeg\n    All rights reserved.\n\n### Stack-less Just-In-Time compiler\n\n    Written by:       Zoltan Herczeg\n    Email local part: hzmester\n    Email domain:     freemail.hu\n\n    Copyright (c) 2009-2024 Zoltan Herczeg\n    All rights reserved.\n\nThe code in the `deps/sljit` directory has its own LICENSE file.\n\n### All other contributions\n\nMany other contributors have participated in the authorship of PCRE2. As PCRE2\nhas never required a Contributor Licensing Agreement, or other copyright\nassignment agreement, all contributions have copyright retained by each\noriginal contributor or their employer.\n\n\nTHE \"BSD\" LICENCE\n-----------------\n\nRedistribution and use in source and binary forms, with or without\nmodification, are permitted provided that the following conditions are met:\n\n* Redistributions of source code must retain the above copyright notices,\n  this list of conditions and the following disclaimer.\n\n* Redistributions in binary form must reproduce the above copyright\n  notices, this list of conditions and the following disclaimer in the\n  documentation and/or other materials provided with the distribution.\n\n* Neither the name of the University of Cambridge nor the names of any\n  contributors may be used to endorse or promote products derived from this\n  software without specific prior written permission.\n\nTHIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS \"AS IS\"\nAND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE\nIMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE\nARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE\nLIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR\nCONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF\nSUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS\nINTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN\nCONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE)\nARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE\nPOSSIBILITY OF SUCH DAMAGE.\n\n\nEXEMPTION FOR BINARY LIBRARY-LIKE PACKAGES\n------------------------------------------\n\nThe second condition in the BSD licence (covering binary redistributions) does\nnot apply all the way down a chain of software. If binary package A includes\nPCRE2, it must respect the condition, but if package B is software that\nincludes package A, the condition is not imposed on package B unless it uses\nPCRE2 independently.\n"""
+
+    [[builds.products]]
+    flags = ["RTLD_DEEPBIND", "RTLD_LAZY"]
+    path = "lib/libpcre2-16.0.dylib"
+    linkage = "dynamic"
+    type = "library"
+    name = "libpcre2_16"
+    soname = "@rpath/libpcre2-16.0.dylib"
+    system_deps = ["System"]
+    deps = []
+    [[builds.products]]
+    flags = ["RTLD_DEEPBIND", "RTLD_LAZY"]
+    path = "lib/libpcre2-32.0.dylib"
+    linkage = "dynamic"
+    type = "library"
+    name = "libpcre2_32"
+    soname = "@rpath/libpcre2-32.0.dylib"
+    system_deps = ["System"]
+    deps = []
+
+    [builds.auxilliary_artifacts.extract_log]
+    treehash = "sha1:68fe0391da5174edd2a124e7408e185a34f87ee0"
+
+        [[builds.auxilliary_artifacts.extract_log.download_sources]]
+        tarball_hash = "sha256:d334d7c7d1bbbc7867b04c8a909febd22be4625d0446902f74337d71909a5bfb"
+        url = "https://github.com/JuliaBinaryWrappers/PCRE2_16_32_jll.jl/releases/download/PCRE2_16_32-v10.50.0/PCRE2_16_32-extract_log.v10.50.0.aarch64-apple-darwin20.tar.gz"
+
+    [builds.auxilliary_artifacts.build_log]
+    treehash = "sha1:420aab3e9d2785e008569a1379ddcddb00a9bc0d"
+
+        [[builds.auxilliary_artifacts.build_log.download_sources]]
+        tarball_hash = "sha256:c9f3c9283e49ec890382e57327c40e9c142af4b9556fe0063df9d5a13ff8dc03"
+        url = "https://github.com/JuliaBinaryWrappers/PCRE2_16_32_jll.jl/releases/download/PCRE2_16_32-v10.50.0/PCRE2_16_32-build_log.v10.50.0.aarch64-apple-darwin20.tar.gz"
+
+    [[builds.sources]]
+    treehash = "sha1:5fd0201b36a6a0b7c092b64fb9993e1eb87c91f2"
+    url = "https://github.com/PCRE2Project/pcre2/releases/download/pcre2-10.50/pcre2-10.50.tar.bz2"
+
+    [builds.callback_defs]
+[[builds]]
+name = "PCRE2_16_32"
+platform = "x86_64-unknown-freebsd14.1"
+deps = []
+lazy = "false"
+src_version = "10.50.0"
+
+    [builds.artifact]
+    treehash = "sha1:549559a6dfefc786d09bef78090510256a3ff11a"
+
+        [[builds.artifact.download_sources]]
+        tarball_hash = "sha256:ee7f88b2b3c7766be883102f80fa53175076799e413c80e3dc6ce316c1b85487"
+        url = "https://github.com/JuliaBinaryWrappers/PCRE2_16_32_jll.jl/releases/download/PCRE2_16_32-v10.50.0/PCRE2_16_32.v10.50.0.x86_64-unknown-freebsd14.1.tar.gz"
+
+    [[builds.licenses]]
+    filename = "LICENCE.md"
+    license_type = "BSD-3-Clause"
+    license_text = """PCRE2 Licence\n=============\n\n| SPDX-License-Identifier: | BSD-3-Clause WITH PCRE2-exception |\n|---------|-------|\n\nPCRE2 is a library of functions to support regular expressions whose syntax\nand semantics are as close as possible to those of the Perl 5 language.\n\nReleases 10.00 and above of PCRE2 are distributed under the terms of the \"BSD\"\nlicence, as specified below, with one exemption for certain binary\nredistributions. The documentation for PCRE2, supplied in the \"doc\" directory,\nis distributed under the same terms as the software itself. The data in the\ntestdata directory is not copyrighted and is in the public domain.\n\nThe basic library functions are written in C and are freestanding. Also\nincluded in the distribution is a just-in-time compiler that can be used to\noptimize pattern matching. This is an optional feature that can be omitted when\nthe library is built. The just-in-time compiler is separately licensed under the\n\"2-clause BSD\" licence.\n\n\nCOPYRIGHT\n---------\n\n### The basic library functions\n\n    Written by:       Philip Hazel\n    Email local part: Philip.Hazel\n    Email domain:     gmail.com\n\n    Retired from University of Cambridge Computing Service,\n    Cambridge, England.\n\n    Copyright (c) 1997-2007 University of Cambridge\n    Copyright (c) 2007-2024 Philip Hazel\n    All rights reserved.\n\n### PCRE2 Just-In-Time compilation support\n\n    Written by:       Zoltan Herczeg\n    Email local part: hzmester\n    Email domain:     freemail.hu\n\n    Copyright (c) 2010-2024 Zoltan Herczeg\n    All rights reserved.\n\n### Stack-less Just-In-Time compiler\n\n    Written by:       Zoltan Herczeg\n    Email local part: hzmester\n    Email domain:     freemail.hu\n\n    Copyright (c) 2009-2024 Zoltan Herczeg\n    All rights reserved.\n\nThe code in the `deps/sljit` directory has its own LICENSE file.\n\n### All other contributions\n\nMany other contributors have participated in the authorship of PCRE2. As PCRE2\nhas never required a Contributor Licensing Agreement, or other copyright\nassignment agreement, all contributions have copyright retained by each\noriginal contributor or their employer.\n\n\nTHE \"BSD\" LICENCE\n-----------------\n\nRedistribution and use in source and binary forms, with or without\nmodification, are permitted provided that the following conditions are met:\n\n* Redistributions of source code must retain the above copyright notices,\n  this list of conditions and the following disclaimer.\n\n* Redistributions in binary form must reproduce the above copyright\n  notices, this list of conditions and the following disclaimer in the\n  documentation and/or other materials provided with the distribution.\n\n* Neither the name of the University of Cambridge nor the names of any\n  contributors may be used to endorse or promote products derived from this\n  software without specific prior written permission.\n\nTHIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS \"AS IS\"\nAND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE\nIMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE\nARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE\nLIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR\nCONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF\nSUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS\nINTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN\nCONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE)\nARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE\nPOSSIBILITY OF SUCH DAMAGE.\n\n\nEXEMPTION FOR BINARY LIBRARY-LIKE PACKAGES\n------------------------------------------\n\nThe second condition in the BSD licence (covering binary redistributions) does\nnot apply all the way down a chain of software. If binary package A includes\nPCRE2, it must respect the condition, but if package B is software that\nincludes package A, the condition is not imposed on package B unless it uses\nPCRE2 independently.\n"""
+
+    [[builds.products]]
+    flags = ["RTLD_DEEPBIND", "RTLD_LAZY"]
+    path = "lib/libpcre2-16.so.0.17.0"
+    linkage = "dynamic"
+    type = "library"
+    name = "libpcre2_16"
+    soname = "libpcre2-16.so.0"
+    system_deps = ["c", "thr"]
+    deps = []
+    [[builds.products]]
+    flags = ["RTLD_DEEPBIND", "RTLD_LAZY"]
+    path = "lib/libpcre2-32.so.0.17.0"
+    linkage = "dynamic"
+    type = "library"
+    name = "libpcre2_32"
+    soname = "libpcre2-32.so.0"
+    system_deps = ["c", "thr"]
+    deps = []
+
+    [builds.auxilliary_artifacts.extract_log]
+    treehash = "sha1:e3bdfc54d24e1b69cf005fde92ec802cfcdc35c0"
+
+        [[builds.auxilliary_artifacts.extract_log.download_sources]]
+        tarball_hash = "sha256:146f8a2157f240356aa37a983c8996db891514d706d6b0ad97c6d0a847f167ee"
+        url = "https://github.com/JuliaBinaryWrappers/PCRE2_16_32_jll.jl/releases/download/PCRE2_16_32-v10.50.0/PCRE2_16_32-extract_log.v10.50.0.x86_64-unknown-freebsd14.1.tar.gz"
+
+    [builds.auxilliary_artifacts.build_log]
+    treehash = "sha1:9ad5ebaadafea78b7afe2bd7029371df8c924a79"
+
+        [[builds.auxilliary_artifacts.build_log.download_sources]]
+        tarball_hash = "sha256:50a9f7011d5166c560b0d6badf12ed12dccbc6ea32c396294030ac46c5350411"
+        url = "https://github.com/JuliaBinaryWrappers/PCRE2_16_32_jll.jl/releases/download/PCRE2_16_32-v10.50.0/PCRE2_16_32-build_log.v10.50.0.x86_64-unknown-freebsd14.1.tar.gz"
+
+    [[builds.sources]]
+    treehash = "sha1:5fd0201b36a6a0b7c092b64fb9993e1eb87c91f2"
+    url = "https://github.com/PCRE2Project/pcre2/releases/download/pcre2-10.50/pcre2-10.50.tar.bz2"
+
+    [builds.callback_defs]
+[[builds]]
+name = "PCRE2_16_32"
+platform = "aarch64-unknown-freebsd14.1"
+deps = []
+lazy = "false"
+src_version = "10.50.0"
+
+    [builds.artifact]
+    treehash = "sha1:03b67c5fafe2c3ada6b1369b1806c7f429a2526b"
+
+        [[builds.artifact.download_sources]]
+        tarball_hash = "sha256:0c5fdc3f3644c086f71597e621425c74267cd5e0cbe06e840c2d29afeff4ce11"
+        url = "https://github.com/JuliaBinaryWrappers/PCRE2_16_32_jll.jl/releases/download/PCRE2_16_32-v10.50.0/PCRE2_16_32.v10.50.0.aarch64-unknown-freebsd14.1.tar.gz"
+
+    [[builds.licenses]]
+    filename = "LICENCE.md"
+    license_type = "BSD-3-Clause"
+    license_text = """PCRE2 Licence\n=============\n\n| SPDX-License-Identifier: | BSD-3-Clause WITH PCRE2-exception |\n|---------|-------|\n\nPCRE2 is a library of functions to support regular expressions whose syntax\nand semantics are as close as possible to those of the Perl 5 language.\n\nReleases 10.00 and above of PCRE2 are distributed under the terms of the \"BSD\"\nlicence, as specified below, with one exemption for certain binary\nredistributions. The documentation for PCRE2, supplied in the \"doc\" directory,\nis distributed under the same terms as the software itself. The data in the\ntestdata directory is not copyrighted and is in the public domain.\n\nThe basic library functions are written in C and are freestanding. Also\nincluded in the distribution is a just-in-time compiler that can be used to\noptimize pattern matching. This is an optional feature that can be omitted when\nthe library is built. The just-in-time compiler is separately licensed under the\n\"2-clause BSD\" licence.\n\n\nCOPYRIGHT\n---------\n\n### The basic library functions\n\n    Written by:       Philip Hazel\n    Email local part: Philip.Hazel\n    Email domain:     gmail.com\n\n    Retired from University of Cambridge Computing Service,\n    Cambridge, England.\n\n    Copyright (c) 1997-2007 University of Cambridge\n    Copyright (c) 2007-2024 Philip Hazel\n    All rights reserved.\n\n### PCRE2 Just-In-Time compilation support\n\n    Written by:       Zoltan Herczeg\n    Email local part: hzmester\n    Email domain:     freemail.hu\n\n    Copyright (c) 2010-2024 Zoltan Herczeg\n    All rights reserved.\n\n### Stack-less Just-In-Time compiler\n\n    Written by:       Zoltan Herczeg\n    Email local part: hzmester\n    Email domain:     freemail.hu\n\n    Copyright (c) 2009-2024 Zoltan Herczeg\n    All rights reserved.\n\nThe code in the `deps/sljit` directory has its own LICENSE file.\n\n### All other contributions\n\nMany other contributors have participated in the authorship of PCRE2. As PCRE2\nhas never required a Contributor Licensing Agreement, or other copyright\nassignment agreement, all contributions have copyright retained by each\noriginal contributor or their employer.\n\n\nTHE \"BSD\" LICENCE\n-----------------\n\nRedistribution and use in source and binary forms, with or without\nmodification, are permitted provided that the following conditions are met:\n\n* Redistributions of source code must retain the above copyright notices,\n  this list of conditions and the following disclaimer.\n\n* Redistributions in binary form must reproduce the above copyright\n  notices, this list of conditions and the following disclaimer in the\n  documentation and/or other materials provided with the distribution.\n\n* Neither the name of the University of Cambridge nor the names of any\n  contributors may be used to endorse or promote products derived from this\n  software without specific prior written permission.\n\nTHIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS \"AS IS\"\nAND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE\nIMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE\nARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE\nLIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR\nCONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF\nSUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS\nINTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN\nCONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE)\nARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE\nPOSSIBILITY OF SUCH DAMAGE.\n\n\nEXEMPTION FOR BINARY LIBRARY-LIKE PACKAGES\n------------------------------------------\n\nThe second condition in the BSD licence (covering binary redistributions) does\nnot apply all the way down a chain of software. If binary package A includes\nPCRE2, it must respect the condition, but if package B is software that\nincludes package A, the condition is not imposed on package B unless it uses\nPCRE2 independently.\n"""
+
+    [[builds.products]]
+    flags = ["RTLD_DEEPBIND", "RTLD_LAZY"]
+    path = "lib/libpcre2-16.so.0.17.0"
+    linkage = "dynamic"
+    type = "library"
+    name = "libpcre2_16"
+    soname = "libpcre2-16.so.0"
+    system_deps = ["c", "thr"]
+    deps = []
+    [[builds.products]]
+    flags = ["RTLD_DEEPBIND", "RTLD_LAZY"]
+    path = "lib/libpcre2-32.so.0.17.0"
+    linkage = "dynamic"
+    type = "library"
+    name = "libpcre2_32"
+    soname = "libpcre2-32.so.0"
+    system_deps = ["c", "thr"]
+    deps = []
+
+    [builds.auxilliary_artifacts.extract_log]
+    treehash = "sha1:4aa1bd8d610b90b8ed42a71de6c049bda0f34102"
+
+        [[builds.auxilliary_artifacts.extract_log.download_sources]]
+        tarball_hash = "sha256:9dcd2f071706b14db9eaf8c1d7329d329620e05033ca57a9d3108be988c0a7b0"
+        url = "https://github.com/JuliaBinaryWrappers/PCRE2_16_32_jll.jl/releases/download/PCRE2_16_32-v10.50.0/PCRE2_16_32-extract_log.v10.50.0.aarch64-unknown-freebsd14.1.tar.gz"
+
+    [builds.auxilliary_artifacts.build_log]
+    treehash = "sha1:59b521d814b51e37074aa5eef0d6ce7316d28f94"
+
+        [[builds.auxilliary_artifacts.build_log.download_sources]]
+        tarball_hash = "sha256:8d708a97555c03515f9fa2193edb0a6e02b442f030618d1ec6f442d50be89cac"
+        url = "https://github.com/JuliaBinaryWrappers/PCRE2_16_32_jll.jl/releases/download/PCRE2_16_32-v10.50.0/PCRE2_16_32-build_log.v10.50.0.aarch64-unknown-freebsd14.1.tar.gz"
+
+    [[builds.sources]]
+    treehash = "sha1:5fd0201b36a6a0b7c092b64fb9993e1eb87c91f2"
+    url = "https://github.com/PCRE2Project/pcre2/releases/download/pcre2-10.50/pcre2-10.50.tar.bz2"
+
+    [builds.callback_defs]
+[[builds]]
+name = "PCRE2_16_32"
+platform = "x86_64-linux-gnu-sanitize+memory"
+deps = []
+lazy = "false"
+src_version = "10.50.0"
+
+    [builds.artifact]
+    treehash = "sha1:fdf3a3ec35b47d9579aabf5f17a9781f7b0674dc"
+
+        [[builds.artifact.download_sources]]
+        tarball_hash = "sha256:573ea2bf1f9735f55949d1191656ef1b5bf43179446bddcd856dd73ba3cef886"
+        url = "https://github.com/JuliaBinaryWrappers/PCRE2_16_32_jll.jl/releases/download/PCRE2_16_32-v10.50.0/PCRE2_16_32.v10.50.0.x86_64-linux-gnu-sanitize+memory.tar.gz"
+
+    [[builds.licenses]]
+    filename = "LICENCE.md"
+    license_type = "BSD-3-Clause"
+    license_text = """PCRE2 Licence\n=============\n\n| SPDX-License-Identifier: | BSD-3-Clause WITH PCRE2-exception |\n|---------|-------|\n\nPCRE2 is a library of functions to support regular expressions whose syntax\nand semantics are as close as possible to those of the Perl 5 language.\n\nReleases 10.00 and above of PCRE2 are distributed under the terms of the \"BSD\"\nlicence, as specified below, with one exemption for certain binary\nredistributions. The documentation for PCRE2, supplied in the \"doc\" directory,\nis distributed under the same terms as the software itself. The data in the\ntestdata directory is not copyrighted and is in the public domain.\n\nThe basic library functions are written in C and are freestanding. Also\nincluded in the distribution is a just-in-time compiler that can be used to\noptimize pattern matching. This is an optional feature that can be omitted when\nthe library is built. The just-in-time compiler is separately licensed under the\n\"2-clause BSD\" licence.\n\n\nCOPYRIGHT\n---------\n\n### The basic library functions\n\n    Written by:       Philip Hazel\n    Email local part: Philip.Hazel\n    Email domain:     gmail.com\n\n    Retired from University of Cambridge Computing Service,\n    Cambridge, England.\n\n    Copyright (c) 1997-2007 University of Cambridge\n    Copyright (c) 2007-2024 Philip Hazel\n    All rights reserved.\n\n### PCRE2 Just-In-Time compilation support\n\n    Written by:       Zoltan Herczeg\n    Email local part: hzmester\n    Email domain:     freemail.hu\n\n    Copyright (c) 2010-2024 Zoltan Herczeg\n    All rights reserved.\n\n### Stack-less Just-In-Time compiler\n\n    Written by:       Zoltan Herczeg\n    Email local part: hzmester\n    Email domain:     freemail.hu\n\n    Copyright (c) 2009-2024 Zoltan Herczeg\n    All rights reserved.\n\nThe code in the `deps/sljit` directory has its own LICENSE file.\n\n### All other contributions\n\nMany other contributors have participated in the authorship of PCRE2. As PCRE2\nhas never required a Contributor Licensing Agreement, or other copyright\nassignment agreement, all contributions have copyright retained by each\noriginal contributor or their employer.\n\n\nTHE \"BSD\" LICENCE\n-----------------\n\nRedistribution and use in source and binary forms, with or without\nmodification, are permitted provided that the following conditions are met:\n\n* Redistributions of source code must retain the above copyright notices,\n  this list of conditions and the following disclaimer.\n\n* Redistributions in binary form must reproduce the above copyright\n  notices, this list of conditions and the following disclaimer in the\n  documentation and/or other materials provided with the distribution.\n\n* Neither the name of the University of Cambridge nor the names of any\n  contributors may be used to endorse or promote products derived from this\n  software without specific prior written permission.\n\nTHIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS \"AS IS\"\nAND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE\nIMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE\nARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE\nLIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR\nCONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF\nSUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS\nINTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN\nCONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE)\nARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE\nPOSSIBILITY OF SUCH DAMAGE.\n\n\nEXEMPTION FOR BINARY LIBRARY-LIKE PACKAGES\n------------------------------------------\n\nThe second condition in the BSD licence (covering binary redistributions) does\nnot apply all the way down a chain of software. If binary package A includes\nPCRE2, it must respect the condition, but if package B is software that\nincludes package A, the condition is not imposed on package B unless it uses\nPCRE2 independently.\n"""
+
+    [[builds.products]]
+    flags = ["RTLD_DEEPBIND", "RTLD_LAZY"]
+    path = "lib/libpcre2-16.so.0.17.0"
+    linkage = "dynamic"
+    type = "library"
+    name = "libpcre2_16"
+    soname = "libpcre2-16.so.0"
+    system_deps = ["c", "pthread"]
+    deps = []
+    [[builds.products]]
+    flags = ["RTLD_DEEPBIND", "RTLD_LAZY"]
+    path = "lib/libpcre2-32.so.0.17.0"
+    linkage = "dynamic"
+    type = "library"
+    name = "libpcre2_32"
+    soname = "libpcre2-32.so.0"
+    system_deps = ["c", "pthread"]
+    deps = []
+
+    [builds.auxilliary_artifacts.extract_log]
+    treehash = "sha1:3d421ff25f36d02dd0ff9f4b0cdb7871160f7378"
+
+        [[builds.auxilliary_artifacts.extract_log.download_sources]]
+        tarball_hash = "sha256:a110fe97fd7830e91643d84e51ab6654f45f7f2ae4f2223563c116bca2e71c92"
+        url = "https://github.com/JuliaBinaryWrappers/PCRE2_16_32_jll.jl/releases/download/PCRE2_16_32-v10.50.0/PCRE2_16_32-extract_log.v10.50.0.x86_64-linux-gnu-sanitize+memory.tar.gz"
+
+    [builds.auxilliary_artifacts.build_log]
+    treehash = "sha1:8abe3eeb9c28e03b639b94c4c40054f9d4bae991"
+
+        [[builds.auxilliary_artifacts.build_log.download_sources]]
+        tarball_hash = "sha256:e9bbc267fcff23135e38e717201aa6449ee752f7d8c6e890dd285a492ab7e878"
+        url = "https://github.com/JuliaBinaryWrappers/PCRE2_16_32_jll.jl/releases/download/PCRE2_16_32-v10.50.0/PCRE2_16_32-build_log.v10.50.0.x86_64-linux-gnu-sanitize+memory.tar.gz"
+
+    [[builds.sources]]
+    treehash = "sha1:5fd0201b36a6a0b7c092b64fb9993e1eb87c91f2"
+    url = "https://github.com/PCRE2Project/pcre2/releases/download/pcre2-10.50/pcre2-10.50.tar.bz2"
+
+    [builds.callback_defs]
